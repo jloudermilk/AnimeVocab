@@ -99,24 +99,35 @@ Each of these breaks the import or produces a bad deck. Do not do any of them.
 | Inventing words the show does not use, or proper nouns the user did not ask for | Lists must reflect the show. If you are unsure a word appears, prefer a word you are sure about. |
 | Writing an explanation instead of a file ("Here is how you could make this list…") | The deliverable is the files. |
 
-## 1.4 Size and selection
+## 1.4 Selection: no word count, no cap
 
-Unless the user gives numbers:
+There is **no target size and no upper limit** for any file. The length of
+a list is whatever the episode or season actually calls for. Do not aim for
+a round number, do not stop at a count, and do not pad or trim to make the
+files look uniform. Twelve episode files that all have exactly the same
+number of words is a sign the lists were cut to a number instead of built
+from the dialogue.
 
-- Season file: **60 to 120** words. These are words that appear in many
-  episodes, plus the core nouns of the setting (jobs, magic terms, titles,
-  factions, places that recur).
-- Episode file: **25 to 50** words. Words a learner meets in that episode that
-  are **not** in the season file, ordered roughly by when they first appear
-  in the episode. If a season word is also important to the episode, it may be
-  repeated in the episode file; the app merges it into one card.
+- **Season file:** every word that recurs across the season and every core
+  noun of the setting (jobs, magic terms, titles, factions, places that come
+  up again and again). If that is 40 words, deliver 40; if it is 200,
+  deliver 200.
+- **Episode file:** every word a learner meets in that episode that is worth
+  a card and is **not** already in the season file, ordered roughly by when
+  it first appears. Include the words that are spoken several times in the
+  episode before the ones that appear once; a word said five times matters
+  more than a rare word said once. If a season word is also central to the
+  episode it may be repeated; the app merges it into one card.
 
 Prefer: content words (nouns, verbs, adjectives, adverbs), set phrases that
 appear as-is in subtitles, and words that carry the plot. Avoid: particles,
-pronouns, numbers, basic greetings that any beginner already knows, unless the
-user asked for a beginner-level list.
+pronouns, numbers, and greetings every beginner knows, unless the user asked
+for a beginner-level list. Avoid filling a list with only rare, literary or
+one-off words: those belong in the list, but not instead of the everyday
+words the episode actually leans on.
 
-If the user gives a target count, hit it exactly, ±2.
+If the user gives a number, treat it as a minimum, not a cap: deliver at
+least that many and keep going while there are words worth adding.
 
 ## 1.5 Self-check you must run before answering
 
@@ -276,6 +287,6 @@ Generate AnimeVocab word lists for <SHOW NAME>, season <N>, episodes 1 to <M>.
 Follow the attached FORMAT.md exactly, Part 1 in particular: one season file
 plus one file per episode, every file complete, three or four TAB-separated
 fields per line, hiragana readings, no placeholders, no skipped episodes.
-Target sizes: season file <S> words, each episode file <E> words.
+There is no word count: include every word worth a card, frequent ones first.
 Run the Part 1.5 self-check and report its results after the files.
 ```
