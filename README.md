@@ -49,7 +49,7 @@ One word per line. Fields are separated by a TAB, `|` or `;`:
 なるほど                           (bare word, fill in later from Browse > Edit)
 ```
 
-See `samples/` for a season list and two episode lists, and
+See `data/sample-show/` for a season list and two episode lists, and
 [FORMAT.md](FORMAT.md) for the full rules (separators, headers, how 1–4 fields
 are interpreted, file naming, duplicates).
 
@@ -66,6 +66,26 @@ everywhere.
 
 Re-importing a file replaces that list's membership but keeps review progress
 for words still present.
+
+## Keeping lists in the repo
+
+You can commit your word lists instead of uploading them by hand each time:
+
+```
+data/
+  my-show/
+    show.json            optional: { "name": "My Show (Season 1)" }
+    season_common.txt    any name containing "season" or "common"
+    ep01.txt
+    ep02.txt
+```
+
+`data/index.json` is generated from those folders by `python
+tools/build_index.py`, and the Pages workflow regenerates it on every deploy,
+so committing the `.txt` files is enough. The Import page then shows a
+**Library** panel listing every show in `data/`; one click creates (or
+refreshes) the show in your browser from those files. Run the script
+locally before testing with the local server.
 
 ## Studying
 
@@ -90,5 +110,6 @@ js/parser.js      text list parser, episode number detection
 js/srs.js         scheduler (pure functions)
 js/store.js       localStorage model, import/merge logic
 js/app.js         views and event handling
-samples/          example lists
+data/             word lists kept in the repo (+ generated index.json)
+tools/build_index.py  regenerates data/index.json
 ```

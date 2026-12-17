@@ -8,6 +8,7 @@ const App = (() => {
   let session = null; // { deckId, card, flipped, front, counts:{reviews}, lastCard }
   let browseFilter = { deck: 'all', q: '', state: '' };
   let toastTimer = null;
+  let library = null; // null = not requested yet; { loading } | { error } | { shows: [...] }
 
   // ---------- boot ----------
   function init() {
@@ -223,14 +224,84 @@ const App = (() => {
     </section>`;
   }
 
+  // ---------- library (word lists committed to the repo under data/) ----------
+  function loadLibrary() {
+    if (library) return;
+    library = { loading: true };
+    fetch('data/index.json', { cache: 'no-cache' })
+      .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then((d) => { library = { shows: Array.isArray(d.shows) ? d.shows : [] }; })
+      .catch((e) => { library = { error: e.message, shows: [] }; })
+      .then(() => { if (view === 'import') render(); });
+  }
+
+  function renderLibrary() {
+    if (!library || library.loading) {
+      loadLibrary();
+      return `<div class="library"><h3>Library</h3><p class="muted tiny">Looking for word lists in the repo…</p></div>`;
+    }
+    if (library.error) {
+      return `<div class="library"><h3>Library</h3><p class="muted tiny">No repo word lists available (data/index.json: ${esc(library.error)}). Lists in <code>data/</code> appear here when the app is served from the repo.</p></div>`;
+    }
+    if (!library.shows.length) {
+      return `<div class="library"><h3>Library</h3><p class="muted tiny">No shows in <code>data/</code> yet. Add a folder with word lists and run <code>tools/build_index.py</code>.</p></div>`;
+    }
+    const mine = Store.listShows();
+    const rows = library.shows.map((s) => {
+      const existing = mine.find((x) => x.source === s.id);
+      const epWords = s.episodes.reduce((a, e) => a + (e.words || 0), 0);
+      const parts = [];
+      parts.push(s.season ? `${s.season.words} season words` : 'no season list');
+      parts.push(`${s.episodes.length} episode${s.episodes.length === 1 ? '' : 's'} (${epWords} words)`);
+      return `<div class="lib-row">
+        <div><strong>${esc(s.name)}</strong><div class="tiny muted">${parts.join(' · ')}${existing ? ` · loaded as “${esc(existing.name)}”` : ''}</div></div>
+        <button class="${existing ? '' : 'primary'} small" data-action="lib-load" data-show="${esc(s.id)}" title="${existing ? 'Re-import the files; review progress is kept' : 'Create this show from the repo files'}">${existing ? 'Refresh' : 'Load'}</button>
+      </div>`;
+    }).join('');
+    return `<div class="library"><h3>Library</h3><p class="muted tiny">Word lists stored in the repo's <code>data/</code> folder.</p>${rows}</div>`;
+  }
+
+  async function loadFromLibrary(id) {
+    const s = library && library.shows ? library.shows.find((x) => x.id === id) : null;
+    if (!s) return;
+    const base = 'data/' + encodeURIComponent(id) + '/';
+    const fetchText = async (file) => {
+      const r = await fetch(base + encodeURIComponent(file), { cache: 'no-cache' });
+      if (!r.ok) throw new Error(file + ': HTTP ' + r.status);
+      return r.text();
+    };
+    try {
+      // Fetch everything first so a missing file leaves the current data untouched.
+      const seasonText = s.season ? await fetchText(s.season.file) : null;
+      const epTexts = [];
+      for (const ep of s.episodes) epTexts.push([ep, await fetchText(ep.file)]);
+      let target = Store.listShows().find((x) => x.source === id);
+      if (!target) { target = Store.createShow(s.name); target.source = id; }
+      if (seasonText !== null) Store.importSeason(target, Parser.parseList(seasonText), s.season.title);
+      for (const [ep, text] of epTexts) {
+        const parsed = Parser.parseList(text);
+        Store.importEpisode(target, parsed, ep.n, ep.title || parsed.meta.title || '');
+      }
+      Store.setCurrentShow(target.id);
+      show = target;
+      session = null;
+      toast(`Loaded ${s.name}: ${Object.keys(target.cards).length} cards`);
+      view = 'decks';
+    } catch (e) {
+      toast('Load failed: ' + e.message, 5000);
+    }
+    render();
+  }
+
   // ---------- import ----------
   function renderImport() {
     const nameBox = show ? '' : `<div class="field"><label>Show name</label><input id="show-name" placeholder="e.g. Frieren Season 1"><button class="primary" data-action="create-show">Create</button>
       <p class="hint">Create a show first, then import its word lists.</p></div>`;
-    if (!show) return `<section class="card-panel"><h2>Welcome to AnimeVocab</h2>${nameBox}${formatHelp()}</section>`;
+    if (!show) return `<section class="card-panel"><h2>Welcome to AnimeVocab</h2>${renderLibrary()}<h3>Or start from your own files</h3>${nameBox}${formatHelp()}</section>`;
     const epList = Object.keys(show.episodes).map(Number).sort((a, b) => a - b).map((n) => `<li>Episode ${n}${show.episodes[n].title ? ' – ' + esc(show.episodes[n].title) : ''} <span class="muted">(${show.episodes[n].order.length} words)</span></li>`).join('');
     return `<section class="card-panel">
-      <h2>Import into ${esc(show.name)}</h2>
+      ${renderLibrary()}
+      <h2>Import files into ${esc(show.name)}</h2>
       <div class="import-grid">
         <div class="drop" data-kind="season">
           <h3>Season common words</h3>
@@ -403,6 +474,7 @@ const App = (() => {
     const a = el.dataset.action;
     if (a === 'nav') { view = el.dataset.view; render(); }
     else if (a === 'study') startStudy(el.dataset.deck);
+    else if (a === 'lib-load') { el.disabled = true; el.textContent = 'Loading…'; loadFromLibrary(el.dataset.show); }
     else if (a === 'flip') { if (session && !session.flipped) { session.flipped = true; render(); } }
     else if (a === 'rate') rate(parseInt(el.dataset.rating, 10));
     else if (a === 'create-show') {

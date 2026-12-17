@@ -1,0 +1,28 @@
+{
+  "generated": "2026-12-17T07:24:20Z",
+  "shows": [
+    {
+      "id": "sample-show",
+      "name": "Sample Show (Season 1)",
+      "season": {
+        "file": "season_common.txt",
+        "title": "Season 1 common words",
+        "words": 20
+      },
+      "episodes": [
+        {
+          "file": "ep01.txt",
+          "title": "The Journey's End",
+          "words": 10,
+          "n": 1
+        },
+        {
+          "file": "ep02.txt",
+          "title": "It Didn't Have to Be Magic",
+          "words": 9,
+          "n": 2
+        }
+      ]
+    }
+  ]
+}
