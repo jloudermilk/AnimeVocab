@@ -1,0 +1,22 @@
+# Season-wide common words. Fields: word <TAB> reading <TAB> meaning <TAB> notes (optional)
+@title Season 1 common words
+魔法	まほう	magic
+勇者	ゆうしゃ	hero	勇者パーティー = hero's party
+魔王	まおう	demon king
+魔族	まぞく	demons (as a race)
+旅	たび	journey
+仲間	なかま	companion; party member
+戦い	たたかい	battle
+村	むら	village
+森	もり	forest
+剣	けん	sword
+攻撃	こうげき	attack
+守る	まもる	to protect
+倒す	たおす	to defeat
+約束	やくそく	promise
+記憶	きおく	memory
+時間	じかん	time
+百年	ひゃくねん	a hundred years
+大丈夫	だいじょうぶ	okay; all right
+本当	ほんとう	really; truth
+なるほど	I see; that makes sense

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AnimeVocab – anime flashcards</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">アニメ<span>Vocab</span></div>
+  <select id="show-select" title="Show"></select>
+  <nav>
+    <button data-action="nav" data-view="decks">Decks</button>
+    <button data-action="nav" data-view="import">Import</button>
+    <button data-action="nav" data-view="browse">Browse</button>
+    <button data-action="nav" data-view="settings">Settings</button>
+  </nav>
+</header>
+<main id="main"></main>
+<div id="toast"></div>
+<script src="js/parser.js"></script>
+<script src="js/srs.js"></script>
+<script src="js/store.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

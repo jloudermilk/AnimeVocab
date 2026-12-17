@@ -1,0 +1,76 @@
+# AnimeVocab
+
+A small Anki-style flashcard web app for learning the vocabulary of an anime
+season. Feed it one text file of words that recur across the whole season,
+plus one text file per episode, then review with spaced repetition.
+
+No build step, no server-side code. Everything is plain HTML/CSS/JS and all
+progress is stored in your browser's `localStorage`.
+
+## Run it
+
+Any static file server works. With Python:
+
+```powershell
+python -m http.server 8765
+```
+
+then open <http://localhost:8765/>. (Opening `index.html` directly from disk
+also works in most browsers.)
+
+## Word list format
+
+One word per line. Fields are separated by a TAB, `|` or `;`:
+
+```
+# comments start with #
+@title Season 1 common words     (optional)
+@episode 3                        (optional, episode files only)
+
+魔法	まほう	magic
+勇者	ゆうしゃ	hero	optional notes go in a 4th field
+ありがとう	thank you            (2 fields: kana-only 2nd field = reading, else meaning)
+なるほど                           (bare word, fill in later from Browse > Edit)
+```
+
+See `samples/` for a season list and two episode lists.
+
+### Season vs episode lists
+
+* **Season common words** – one file. Import on the Import page (left box).
+* **Per-episode lists** – one file per episode. Drop several at once; the
+  episode number is taken from an `@episode N` header, else from the file name
+  (`ep03.txt`, `Episode 12.txt`, `S1E07.txt`), else you are asked.
+
+A word that appears in both the season list and an episode list becomes a
+single card tagged with both sources, so studying it in one deck advances it
+everywhere.
+
+Re-importing a file replaces that list's membership but keeps review progress
+for words still present.
+
+## Studying
+
+Decks: *Everything*, the season list, and one deck per episode. Each shows
+new cards available today, cards in learning, and reviews due.
+
+Ratings follow Anki: **Again / Hard / Good / Easy** (keys `1`–`4`, `Space`
+to flip, `Space` again = Good). The scheduler is an SM-2 variant with
+learning steps of 1 and 10 minutes, a 1-day graduating interval, 4-day easy
+interval, 10-minute relearning step on lapses, and ease that moves ±0.15/−0.2
+with a floor of 1.3.
+
+Settings: new cards per day, card direction (Japanese→meaning,
+meaning→Japanese, or mixed), JSON backup/restore, reset progress.
+
+## Layout
+
+```
+index.html        page shell
+css/style.css
+js/parser.js      text list parser, episode number detection
+js/srs.js         scheduler (pure functions)
+js/store.js       localStorage model, import/merge logic
+js/app.js         views and event handling
+samples/          example lists
+```
