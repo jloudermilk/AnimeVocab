@@ -14,31 +14,53 @@ it literally. Part 2 is the reference the contract is built on.**
 
 For one anime season you deliver:
 
-1. **One season file** named `season_common.txt` containing the words that
-   recur across the season (names of core concepts, recurring phrases, things
-   the characters say in most episodes).
-2. **One episode file per episode** named `ep01.txt`, `ep02.txt`, …
-   `epNN.txt` (two-digit, zero-padded) containing the words a learner needs
-   for that specific episode.
+1. **One season file** containing the words that recur across the season
+   (names of core concepts, recurring phrases, things the characters say in
+   most episodes).
+2. **One episode file per episode** containing the words a learner needs for
+   that specific episode.
+
+### File names
+
+Every file name carries the show and the season, so files from different
+shows and seasons can sit in one folder without mixing up:
+
+```
+<Show>_S<season>_season_common.txt
+<Show>_S<season>_ep01.txt
+<Show>_S<season>_ep02.txt
+```
+
+- `<Show>` is the show's name exactly as the user wrote it (Japanese or
+  English), with spaces replaced by `_` and nothing else changed. Do not
+  translate or romanise it unless the user asked.
+- `S<season>` is a capital `S` and the season number without padding:
+  `S1`, `S2`, `S12`.
+- The episode number is two digits, zero-padded: `ep01` … `ep09`, `ep10`,
+  `ep24`. Always the `ep` prefix, never `episode`, `e` or a bare number.
+- The season file always ends in `_season_common.txt`.
+
+Examples: `領民0人スタートの辺境領主様_S1_ep01.txt`,
+`Frieren_S2_season_common.txt`, `Dungeon_Meshi_S1_ep12.txt`.
 
 Deliver **every** episode the user asked for. If the user says "season 1, 12
-episodes", you deliver 13 files: `season_common.txt` and `ep01.txt` through
-`ep12.txt`. Do not stop early, do not offer to "continue in another message"
-unless the output genuinely exceeds your limit, and if it does, say exactly
-which files are complete and which are not.
+episodes", you deliver 13 files: the season file and `_S1_ep01.txt` through
+`_S1_ep12.txt`. Do not stop early, do not offer to "continue in another
+message" unless the output genuinely exceeds your limit, and if it does, say
+exactly which files are complete and which are not.
 
 Present each file as its own fenced code block, preceded by its file name on
 a line of its own, like this:
 
 ````
-season_common.txt
+Frieren_S1_season_common.txt
 ```
 @title Season 1 common words
 魔法	まほう	magic
 …
 ```
 
-ep01.txt
+Frieren_S1_ep01.txt
 ```
 @episode 1
 @title The Journey's End
@@ -135,14 +157,16 @@ After writing the files, check all of these and state the results in one
 short paragraph after the files:
 
 1. Number of files delivered equals the number requested (season + every
-   episode).
+   episode), and every file name follows `<Show>_S<season>_ep01.txt` /
+   `<Show>_S<season>_season_common.txt`.
 2. Every word line has 3 or 4 TAB-separated fields. Report any line that does
    not and fix it.
 3. Every reading is hiragana or katakana only.
 4. No placeholder text (`…`, `etc.`, `TODO`, `[`, `]`) anywhere in any file.
 5. No duplicate word+reading within a file.
 6. Every word that appears in more than one file has the same reading in each.
-7. Word count of each file, listed as `season_common.txt: 84, ep01.txt: 37, …`.
+7. Word count of each file, listed as `Frieren_S1_season_common.txt: 84,
+   Frieren_S1_ep01.txt: 37, …`.
 
 If any check fails, fix the files and run the checks again before answering.
 Do not report a check as passed without having done it.
@@ -150,7 +174,7 @@ Do not report a check as passed without having done it.
 ## 1.6 Minimal complete example (format reference, counts are too small)
 
 ````
-season_common.txt
+Frieren_S1_season_common.txt
 ```
 @title Season 1 common words
 魔法	まほう	magic
@@ -164,7 +188,7 @@ season_common.txt
 パーティー	パーティー	party (group of adventurers)
 ```
 
-ep01.txt
+Frieren_S1_ep01.txt
 ```
 @episode 1
 @title The Journey's End
@@ -181,7 +205,7 @@ ep01.txt
 
 Self-check: 2 files as requested (example). All lines have 3–4 TAB fields.
 Readings kana-only. No placeholders. No duplicates. Shared words: none.
-Counts: season_common.txt: 9, ep01.txt: 8.
+Counts: Frieren_S1_season_common.txt: 9, Frieren_S1_ep01.txt: 8.
 
 ---
 
@@ -240,6 +264,11 @@ identical to the word.
 
 ## 2.5 Episode numbers and file names
 
+A file whose name contains `ep` + digits (`ep01`, `Episode 3`) is an episode
+file; otherwise a name containing `season` or `common` is the season file.
+The episode check comes first, so a show name that contains the word
+"Season" does not turn an episode file into a season file.
+
 An episode file's number is found in this order:
 
 1. `@episode N` header in the file
@@ -255,6 +284,8 @@ An episode file's number is found in this order:
 | `e3_words.txt` | 3 |
 | `07.txt` | 7 |
 | `frieren-season1-ep04.txt` | 4 |
+| `領民0人スタートの辺境領主様_S1_ep07.txt` | 7 |
+| `Frieren_S1_season_common.txt` | season list, not an episode |
 | `notes.txt` | none, the app asks |
 
 Importing a file for an episode number that already exists replaces that

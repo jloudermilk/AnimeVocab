@@ -2,8 +2,10 @@
 """Scan data/<show>/ folders and write data/index.json for the app's Library panel.
 
 Layout:
-  data/<slug>/season_common.txt      any *.txt whose name contains "season" or "common"
-  data/<slug>/ep01.txt ...           every other *.txt; number from "@episode N" or the name
+  data/<slug>/ep01.txt ...           any *.txt with "ep" + digits in its name (a show/season
+                                     prefix like Show_S1_ep01.txt is fine); number from
+                                     "@episode N" or the name
+  data/<slug>/season_common.txt      otherwise, any *.txt whose name contains "season" or "common"
   data/<slug>/show.json (optional)   {"name": "Display name"}
 
 Run from anywhere:  python tools/build_index.py
@@ -62,7 +64,8 @@ def build():
         for f in sorted(folder.glob("*.txt")):
             text = f.read_text(encoding="utf-8-sig")
             entry = {"file": f.name, "title": title_of(text), "words": word_count(text)}
-            if re.search(r"season|common", f.name, re.I):
+            is_episode = episode_number(text, f.name) is not None and re.search(r"(?:^|[\s_-])(?:ep(?:isode)?)[\s_-]*\d+", f.name, re.I)
+            if not is_episode and re.search(r"season|common", f.name, re.I):
                 if season:
                     problems.append(f"{slug}: more than one season file ({season['file']}, {f.name})")
                 season = entry
