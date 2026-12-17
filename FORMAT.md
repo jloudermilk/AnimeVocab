@@ -1,145 +1,240 @@
-# Word list format guide
+# AnimeVocab word list specification
 
-AnimeVocab reads plain text files. You need two kinds:
+This file is the complete specification for the text files AnimeVocab imports.
+It is written so that a person **or an AI assistant** can produce correct files
+from it with no other information. If you are an AI reading this because a
+user asked you to generate vocabulary lists: **Part 1 is your contract. Follow
+it literally. Part 2 is the reference the contract is built on.**
 
-| Kind | How many | What goes in it |
-|---|---|---|
-| **Season list** | one per show | words that recur across the whole season |
-| **Episode list** | one per episode | words worth learning for that episode |
+---
 
-Both kinds use exactly the same line format. The only difference is where you
-import them (left box vs right box on the Import page) and that episode files
-need an episode number.
+# Part 1 – Contract for AI assistants generating lists
 
-## Quick example
+## 1.1 What you must deliver
 
-`season_common.txt`
+For one anime season you deliver:
 
+1. **One season file** named `season_common.txt` containing the words that
+   recur across the season (names of core concepts, recurring phrases, things
+   the characters say in most episodes).
+2. **One episode file per episode** named `ep01.txt`, `ep02.txt`, …
+   `epNN.txt` (two-digit, zero-padded) containing the words a learner needs
+   for that specific episode.
+
+Deliver **every** episode the user asked for. If the user says "season 1, 12
+episodes", you deliver 13 files: `season_common.txt` and `ep01.txt` through
+`ep12.txt`. Do not stop early, do not offer to "continue in another message"
+unless the output genuinely exceeds your limit, and if it does, say exactly
+which files are complete and which are not.
+
+Present each file as its own fenced code block, preceded by its file name on
+a line of its own, like this:
+
+````
+season_common.txt
 ```
-# Frieren season 1 – common words
 @title Season 1 common words
-
 魔法	まほう	magic
-勇者	ゆうしゃ	hero	勇者パーティー = hero's party
-魔王	まおう	demon king
-大丈夫	だいじょうぶ	okay; all right
-なるほど	I see; that makes sense
+…
 ```
 
-`ep01.txt`
-
+ep01.txt
 ```
 @episode 1
 @title The Journey's End
-
 魔王	まおう	demon king
-寿命	じゅみょう	lifespan
-葬送	そうそう	sending off the dead; funeral
-もっと	more
+…
 ```
+````
 
-Note that 魔王 is in both. That is fine and intended: it becomes **one** card
-tagged *Season* and *Ep 1*, and reviewing it in either deck advances it in both.
+(The `…` above is only to shorten this example. You never write `…`.)
 
-## File rules
+## 1.2 Exact line format you must use
 
-- **Encoding:** UTF-8. A leading BOM is ignored. Windows (CRLF) and Unix (LF)
-  line endings both work.
-- **Extension:** `.txt`, `.tsv` or `.csv`. The extension does not change how
-  the file is parsed.
-- **Blank lines** are ignored anywhere.
-- **Comments:** a line whose first non-space character is `#` or `//` is
-  skipped. There are no end-of-line comments; put remarks in the notes field.
-- **Whitespace** around each field is trimmed.
-
-## Header lines
-
-A line starting with `@` sets metadata instead of adding a word. Put headers
-at the top, though they are accepted anywhere.
-
-| Header | Used for | Example |
-|---|---|---|
-| `@title` | deck name shown in the app | `@title Season 1 common words` |
-| `@episode` | episode number (episode files only) | `@episode 3` |
-
-Formats accepted: `@episode 3`, `@episode: 3`, `@episode=3`. Any other `@name`
-is stored but currently unused.
-
-## Word lines
-
-One word per line. Fields are separated by one of these, chosen by the first
-one found on the line (checked in this order):
-
-1. a **TAB** character
-2. a **pipe** `|`
-3. a **semicolon** `;`
-
-Use TAB if you can (what a spreadsheet gives you when you copy cells). Use `|`
-if your editor converts tabs to spaces. Only pick `;` if the meanings never
-contain one, since `;` inside a meaning would be treated as a separator.
-Plain commas are **not** separators, so `a, b, c` inside a meaning is safe.
-
-Fields, in order:
-
-| # | Field | Required | Shown |
-|---|---|---|---|
-| 1 | **word** – as written in the subtitles (kanji, kana or katakana) | yes | card front (JP→meaning) or back |
-| 2 | **reading** – kana | no | under the word, on the back |
-| 3 | **meaning** – English | no | card back (or front in meaning→JP mode) |
-| 4 | **notes** – anything else | no | small text under the meaning |
-
-Extra fields past the fourth are appended to the notes.
-
-### How many fields you give changes the meaning
-
-| Fields | Interpreted as | Example |
-|---|---|---|
-| 1 | word only; fill reading/meaning later from *Browse > Edit* | `なるほど` |
-| 2 | word + **reading** if the 2nd field is kana only, otherwise word + **meaning** | `約束	やくそく` → reading; `もっと	more` → meaning |
-| 3 | word, reading, meaning | `旅	たび	journey` |
-| 4+ | word, reading, meaning, notes | `剣	けん	sword	also 聖剣 = holy sword` |
-
-"Kana only" means hiragana, katakana, the long-vowel mark `ー` and spaces.
-
-If a word has no separate reading (it is already written in kana), leave the
-reading empty with three fields (`ありがとう		thank you`) or just use two
-fields (`ありがとう	thank you`); the reading is not shown when it would repeat
-the word.
-
-### Multiple meanings and alternative readings
-
-Put several meanings in one field, separated with `;` only if you are using
-TAB or `|` as the field separator, or with `,` or ` / `:
+Every word line has **exactly three or four fields separated by a single TAB
+character (U+0009)**:
 
 ```
-守る	まもる	to protect; to keep (a promise)
-本当	ほんとう	really / truth
+word<TAB>reading<TAB>meaning
+word<TAB>reading<TAB>meaning<TAB>notes
 ```
 
-Write a second reading inside the reading field: `明日	あした・あす	tomorrow`.
+| Field | Rule |
+|---|---|
+| **word** | The word as it is written in Japanese subtitles. Kanji with okurigana where kanji is normal (`守る`, not `まもる`). Katakana loanwords stay katakana (`パーティー`). Dictionary form for verbs and adjectives (`倒す`, not `倒した`). |
+| **reading** | Full reading in **hiragana only** (katakana words: repeat the word in katakana). Never romaji. Never empty. Never kanji. For a word that is already all kana, the reading is the word itself. |
+| **meaning** | Concise English. One to three senses separated by `; `. Match the sense used in the show. Verbs start with "to". |
+| **notes** (optional) | Short context: a collocation from the show, nuance, usage note. Omit the field entirely if you have nothing useful. Never write filler like "common word". |
 
-### Comments and blank lines in context
+Header lines:
 
+- Season file: first line `@title <name>`.
+- Episode file: first line `@episode <N>` (plain integer, no zero padding
+  needed here), second line `@title <episode title>` if you know it, otherwise
+  omit `@title`.
+
+Comment lines start with `#`. Use them only for section labels if they help
+the user; never for notes to yourself, apologies, or placeholders.
+
+## 1.3 Shortcuts that are forbidden
+
+Each of these breaks the import or produces a bad deck. Do not do any of them.
+
+| Forbidden | Why |
+|---|---|
+| `…`, `...`, `etc.`, `and so on`, `(more words here)`, `[add remaining]`, `// TODO` | Placeholder lines become garbage cards or hide missing work. Write every word out. |
+| Fewer than three fields on a word line | A two-field line is ambiguous (the app has to guess whether field 2 is a reading or a meaning). A one-field line makes a card with no answer. |
+| Spaces or commas instead of TAB between fields | Spaces are not a separator; the whole line becomes the "word". Commas are not a separator either. |
+| Romaji in the reading field (`mahou`) | Readings must be kana. |
+| Kanji in the reading field | Defeats the purpose of the reading. |
+| Empty reading for a kanji word | The learner cannot pronounce it. |
+| Markdown inside the file: tables, bullets (`- `, `* `), numbering (`1.`), bold, code fences inside the content | The parser sees these as part of the word. |
+| Column headers like `word	reading	meaning` as the first data line | It becomes a card. |
+| Putting several episodes in one file, or several files in one code block | Each file is imported separately. |
+| Skipping episodes, merging two episodes, or delivering fewer files than asked | The user asked for a complete season. |
+| Duplicating a word within the same file | Wasted lines; the parser keeps only the first. |
+| Giving the same word a different reading in different files (`魔王	まおう` in one, `魔王	まお` in another) | They become two separate cards. Keep readings consistent across all files. |
+| Translating into another language than the one the user asked for | Default is English. |
+| Padding the list with trivial words to hit a count (`は`, `を`, `です`, `はい`) | Particles and copulas are not vocabulary. |
+| Inventing words the show does not use, or proper nouns the user did not ask for | Lists must reflect the show. If you are unsure a word appears, prefer a word you are sure about. |
+| Writing an explanation instead of a file ("Here is how you could make this list…") | The deliverable is the files. |
+
+## 1.4 Size and selection
+
+Unless the user gives numbers:
+
+- Season file: **60 to 120** words. These are words that appear in many
+  episodes, plus the core nouns of the setting (jobs, magic terms, titles,
+  factions, places that recur).
+- Episode file: **25 to 50** words. Words a learner meets in that episode that
+  are **not** in the season file, ordered roughly by when they first appear
+  in the episode. If a season word is also important to the episode, it may be
+  repeated in the episode file; the app merges it into one card.
+
+Prefer: content words (nouns, verbs, adjectives, adverbs), set phrases that
+appear as-is in subtitles, and words that carry the plot. Avoid: particles,
+pronouns, numbers, basic greetings that any beginner already knows, unless the
+user asked for a beginner-level list.
+
+If the user gives a target count, hit it exactly, ±2.
+
+## 1.5 Self-check you must run before answering
+
+After writing the files, check all of these and state the results in one
+short paragraph after the files:
+
+1. Number of files delivered equals the number requested (season + every
+   episode).
+2. Every word line has 3 or 4 TAB-separated fields. Report any line that does
+   not and fix it.
+3. Every reading is hiragana or katakana only.
+4. No placeholder text (`…`, `etc.`, `TODO`, `[`, `]`) anywhere in any file.
+5. No duplicate word+reading within a file.
+6. Every word that appears in more than one file has the same reading in each.
+7. Word count of each file, listed as `season_common.txt: 84, ep01.txt: 37, …`.
+
+If any check fails, fix the files and run the checks again before answering.
+Do not report a check as passed without having done it.
+
+## 1.6 Minimal complete example (format reference, counts are too small)
+
+````
+season_common.txt
 ```
-# ---- things people say ----
+@title Season 1 common words
+魔法	まほう	magic
+勇者	ゆうしゃ	hero	勇者パーティー = the hero's party
+魔王	まおう	demon king
+魔族	まぞく	demons (as a race)
+仲間	なかま	companion; party member
+守る	まもる	to protect
 大丈夫	だいじょうぶ	okay; all right
-本当	ほんとう	really; truth
-
-// ---- places ----
-村	むら	village
-森	もり	forest
+なるほど	なるほど	I see; that makes sense
+パーティー	パーティー	party (group of adventurers)
 ```
 
-## Episode numbers and file names
+ep01.txt
+```
+@episode 1
+@title The Journey's End
+英雄	えいゆう	hero (great person)
+平和	へいわ	peace
+王都	おうと	royal capital
+寿命	じゅみょう	lifespan
+葬送	そうそう	sending off the dead; funeral	the show's title word
+後悔	こうかい	regret
+もっと	もっと	more
+知る	しる	to know; to get to know	「もっと知ろうと思った」
+```
+````
 
-An episode file needs a number. It is found in this order:
+Self-check: 2 files as requested (example). All lines have 3–4 TAB fields.
+Readings kana-only. No placeholders. No duplicates. Shared words: none.
+Counts: season_common.txt: 9, ep01.txt: 8.
 
-1. an `@episode N` header in the file
-2. digits in the file name, trying `ep`, `episode` or `e` followed by digits
-   first, then the first digit run anywhere
-3. a prompt in the app asking you for it
+---
 
-File names that work without a header:
+# Part 2 – Full format reference
+
+Everything the parser accepts, including looser forms a human might type by
+hand. An AI should stay within Part 1, which is a strict subset of this.
+
+## 2.1 File rules
+
+- **Encoding:** UTF-8. A leading BOM is ignored. CRLF and LF line endings both
+  work.
+- **Extension:** `.txt`, `.tsv` or `.csv`. The extension does not affect
+  parsing.
+- **Blank lines** are ignored.
+- **Comments:** a line whose first non-space character is `#` or `//` is
+  skipped. There are no end-of-line comments.
+- Leading and trailing whitespace of each field is trimmed.
+
+## 2.2 Header lines
+
+A line starting with `@` sets metadata instead of adding a word.
+
+| Header | Used for | Accepted spellings |
+|---|---|---|
+| `@title` | deck name shown in the app | `@title X`, `@title: X`, `@title=X` |
+| `@episode` | episode number (episode files only) | `@episode 3`, `@episode: 3`, `@episode=3` |
+
+Other `@name` headers are stored but unused.
+
+## 2.3 Field separators
+
+The separator for a line is the first of these found on it, checked in order:
+
+1. TAB
+2. `|`
+3. `;`
+
+So `;` is safe inside a meaning when the line uses TAB or `|`, but on a line
+that has no TAB and no `|`, a `;` splits fields. Commas never split fields.
+
+## 2.4 Field count interpretation
+
+| Fields | Interpreted as |
+|---|---|
+| 1 | word only (reading and meaning empty; edit later in *Browse > Edit*) |
+| 2 | word + **reading** if field 2 is kana only, otherwise word + **meaning** |
+| 3 | word, reading, meaning |
+| 4+ | word, reading, meaning, notes (fields 5+ are appended to notes) |
+
+"Kana only" = hiragana, katakana, `ー`, `・`, spaces.
+
+An empty middle field is allowed: `ありがとう		thank you` is word + empty
+reading + meaning. The app hides the reading on the card when it is empty or
+identical to the word.
+
+## 2.5 Episode numbers and file names
+
+An episode file's number is found in this order:
+
+1. `@episode N` header in the file
+2. the file name: `ep`, `episode` or `e` followed by digits (case-insensitive,
+   optional space, `_` or `-` between), else the first run of digits anywhere
+3. a prompt in the app
 
 | File name | Episode |
 |---|---|
@@ -148,44 +243,39 @@ File names that work without a header:
 | `S1E07.txt` | 7 |
 | `e3_words.txt` | 3 |
 | `07.txt` | 7 |
-| `frieren-season1-ep04.txt` | 4 (the `ep04` match wins over the `1` in `season1`) |
+| `frieren-season1-ep04.txt` | 4 |
+| `notes.txt` | none, the app asks |
 
-Name files with zero-padded numbers (`ep01`, `ep02` … `ep12`) so they sort in
-order in your file manager. The app itself sorts episodes numerically.
+Importing a file for an episode number that already exists replaces that
+episode's list. Words no longer in the file leave that deck; their review
+progress survives if they are still in another list or have been studied.
 
-Importing a file for an episode number that already exists **replaces** that
-episode's list. Words removed from the file leave the deck, but their review
-progress is kept if they are still in another list or have been studied.
+## 2.6 Duplicates and merging
 
-## Duplicates and merging
+Two lines are the same card when **word** and **reading** match
+(case-insensitive). Within a file and across files, the first occurrence wins
+and later ones only fill in fields the first left empty. That is how a word in
+both the season list and an episode list becomes one card tagged with both.
 
-Two lines are the same card when they have the same **word** and the same
-**reading** (case-insensitive). The first occurrence wins; later ones only fill
-in fields the first left empty. This applies within a file and across the
-season and episode lists.
+A different reading makes a different card, so keep readings consistent.
 
-So:
+## 2.7 Not supported
+
+Tags per word, example-sentence cards, cloze deletions, images, audio, pitch
+accent. Put sentences and nuance in the notes field.
+
+---
+
+# Part 3 – Prompt to paste into an AI
+
+Copy the block below, fill in the show, and attach or paste this whole
+FORMAT.md file with it.
 
 ```
-魔王	まおう	demon king        (season list)
-魔王	まおう                   (episode list)   -> same card, meaning kept
-魔王		demon king          (episode list)   -> DIFFERENT card (reading differs)
+Generate AnimeVocab word lists for <SHOW NAME>, season <N>, episodes 1 to <M>.
+Follow the attached FORMAT.md exactly, Part 1 in particular: one season file
+plus one file per episode, every file complete, three or four TAB-separated
+fields per line, hiragana readings, no placeholders, no skipped episodes.
+Target sizes: season file <S> words, each episode file <E> words.
+Run the Part 1.5 self-check and report its results after the files.
 ```
-
-Keep readings consistent between files, or leave them out everywhere for a
-given word, to avoid accidental duplicate cards.
-
-## Things that are not supported (yet)
-
-- Tags or categories per word (the deck membership is the only grouping).
-- Example sentences as separate cards. Put a sentence in the notes field.
-- Images, audio or pitch accent.
-- Cloze deletions.
-
-## Checklist before importing
-
-- [ ] saved as UTF-8
-- [ ] one word per line, fields separated by TAB (or `|`)
-- [ ] episode files either have `@episode N` or a number in the file name
-- [ ] no `;` inside meanings if `;` is your separator
-- [ ] readings spelled the same way in every file
