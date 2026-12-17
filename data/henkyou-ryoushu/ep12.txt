@@ -1,51 +1,218 @@
 @episode 12
+# Words that come up more than once in this episode
+倒れる	たおれる	to collapse; to fall
+晩	ばん	evening; night
 高熱	こうねつ	high fever
-うなされる	うなされる	to moan in one's sleep
+ゆっくり	ゆっくり	slowly; unhurriedly
 化膿	かのう	festering; infection
-傷口	きずぐち	wound opening
 包帯	ほうたい	bandage
-熱冷まし	ねつさまし	fever reducer
-悪化	あっか	getting worse
-命を落とす	いのちをおとす	to lose one's life
-看病	かんびょう	nursing the sick
-先触れ	さきぶれ	advance notice of a visit
-せわしない	せわしない	restless; always rushing
-回復力	かいふくりょく	power of recovery
+飲む	のむ	to drink; to gulp
+休む	やすむ	to rest; to take a break
+簡単	かんたん	simple; easy
+治る	なおる	to get better; to get well
+命	めい	command
+迷惑	めいわく	trouble; bother
+葉っぱ	はっぱ	leaf
+身体	からだ	body
 公務	こうむ	official business
-伺う	うかがう	to visit (humble)
+預かる	あずかる	to look after; to take care of
 幕屋	まくや	tent; pavilion
-毛並み	けなみ	coat (of an animal)
-得体の知れない	えたいのしれない	of unknown nature
-嗅ぎ分ける	かぎわける	to tell by smell
-万能	ばんのう	cure-all; all-purpose
-おとぎ話	おとぎばなし	fairy tale
-実在	じつざい	real existence
-すがる	すがる	to cling to
-情けない	なさけない	pathetic; shameful
-はしゃぐ	はしゃぐ	to romp about excitedly
-鎮まる	しずまる	to subside
-根深い	ねぶかい	deep-rooted
-書記	しょき	secretary; scribe
-同席	どうせき	sitting in
-踏まえる	ふまえる	to take into account
-他言無用	たごんむよう	not to be told to anyone
-仕切り直し	しきりなおし	starting over
+見学	けんがく	tour, look around
+楽しい	たのしい	enjoyable; fun
+ゆえ	ゆえ	reason; because of
+譲る	ゆずる	to give way; to hand over
+持ち出す	もちだす	to take out; to carry out
+本物	ほんもの	genuine article; real thing
+たちまち	たちまち	in an instant; in a moment
+相応	そうおう	fitting, suitable
+許す	ゆるす	to forgive; to allow
+感謝	かんしゃ	thanks; gratitude
 心配り	こころくばり	thoughtfulness
 公爵	こうしゃく	duke	公爵位 = rank of duke
 家名	かめい	family name
+記す	しるす	to write down; to note
+思いつく	おもいつく	to think of; to hit upon
+伯父	おじ	uncle (parent's older brother)
+新しい	あたらしい	new; novel
+相応しい	ふさわしい	worthy, fitting
+古い	ふるい	old; aged
+勇者	ゆうしゃ	hero; brave one
+書き加える	かきくわえる	to add
+署名	しょめい	signature
+補佐	ほさ	aide; assisting
+# Words that come up once
+湖	みずうみ	lake
+うなされる	うなされる	to moan in one's sleep
+植物	しょくぶつ	plant; vegetation
+付着	ふちゃく	sticking to
+傷口	きずぐち	wound opening
+熱冷まし	ねつさまし	fever reducer
+苦い	にがい	bitter
+悪化	あっか	getting worse
+命を落とす	いのちをおとす	to lose one's life
+不調	ふちょう	poor condition
+遠出	とおで	outing far from home
+発見	はっけん	discovery; detection
+遅れる	おくれる	to be late; to be delayed
+看病	かんびょう	nursing the sick
+一口	ひとくち	mouthful; morsel
+つらい	つらい	painful; bitter
+植える	うえる	to plant; to grow
+袋	ふくろ	bag; sack
+退治	たいじ	extermination; slaying
+主	あるじ	master
+下賜	かし	bestowal from a superior
+眠い	ねむい	sleepy; drowsy
+すっかり	すっかり	all; completely
+軽い	かるい	light; feeling light
+膿	うみ	pus
+熱が引く	ねつがひく	for a fever to go down
+止まる	とまる	to stop; to come to a stop
+想像	そうぞう	imagination; guess
+先触れ	さきぶれ	advance notice of a visit
+体調が優れない	たいちょうがすぐれない	to feel unwell
+優れる	すぐれる	to surpass; to outstrip
+せわしない	せわしない	restless; always rushing
+つくづく	つくづく	deeply; keenly
+回復力	かいふくりょく	power of recovery
+伺う	うかがう	to visit (humble)
+滞在	たいざい	stay
+許可	きょか	permission; approval
+宿泊	しゅくはく	lodging
+普通	ふつう	normal; ordinary
+肥える	こえる	to grow fat
+毛並み	けなみ	coat (of an animal)
+王家	おうけ	royal family
+順調	じゅんちょう	going well
+毎日	まいにち	every day
+終える	おえる	to finish
+改める	あらためる	to inspect, check
+生まれ持つ	うまれもつ	to have (something) innate; to be born with
+得体の知れない	えたいのしれない	of unknown nature
+天地がひっくり返る	てんちがひっくりかえる	for the world to turn upside down
+嗅ぎ分ける	かぎわける	to tell by smell
+大騒ぎ	おおさわぎ	clamour; clamor
+癒やす	いやす	to heal; to cure
+万能	ばんのう	cure-all; all-purpose
+伝説	でんせつ	tradition; legend
+おとぎ話	おとぎばなし	fairy tale
+実在	じつざい	real existence
+すがる	すがる	to cling to
+駆る	かる	to drive; to spur on	不安に駆られる = to be seized by anxiety
+名付ける	なづける	to name; to call
+情けない	なさけない	pathetic; shameful
+息を切らす	いきをきらす	to get out of breath
+はしゃぐ	はしゃぐ	to romp about excitedly
+切る	きる	to cut; to cut through
+鎮まる	しずまる	to subside
+方向	ほうこう	direction; orientation
+奇跡	きせき	miracle
+根深い	ねぶかい	deep-rooted
+完全	かんぜん	perfect; complete
+消え去る	きえさる	to disappear; to vanish
+当分	とうぶん	for the present; for the time being
+むちゃ	むちゃ	reckless
+控える	ひかえる	to hold back; to wait in attendance
+会談	かいだん	conversation; conference
+書記	しょき	secretary; scribe
+生ずる	しょうずる	to produce; to yield
+助言	じょげん	advice
+同席	どうせき	sitting in
+本題	ほんだい	the main topic
+愚か者	おろかもの	fool
+金品	きんぴん	money and valuables
+複雑	ふくざつ	complex; complicated
+もうける	もうける	to make a profit
+悪用	あくよう	misuse
+類い	たぐい	kind; sort
+邪念	じゃねん	wicked thoughts
+枯れる	かれる	to wither
+踏まえる	ふまえる	to take into account
+話し合う	はなしあう	to discuss; to talk together
+元々	もともと	originally; by nature
+自体	じたい	itself
+正しい	ただしい	right; correct
+他言無用	たごんむよう	not to be told to anyone
+扱う	あつかう	to treat; to handle
+決定	けってい	decision; determination
+徹底	てってい	making thorough
+願い	ねがい	desire; wish
+仕切り直し	しきりなおし	starting over
+横領	おうりょう	embezzlement
 名乗る	なのる	to call oneself
+権利	けんり	right; privilege
+措置	そち	measure; step
+詳細	しょうさい	details
+文書	ぶんしょ	document; writing
+いきなり	いきなり	abruptly; suddenly
 奮発	ふんぱつ	splashing out
 思惑	おもわく	ulterior motive
+戦時	せんじ	wartime
+失策	しっさく	blunder
+微妙	びみょう	subtle; delicate
+立場	たちば	position, standing
 退位	たいい	abdication
 特権	とっけん	privilege
+余生	よせい	the rest of one's life
+会話	かいわ	conversation
+記録	きろく	record; minutes
 立て替える	たてかえる	to pay on someone's behalf
+そもそも	そもそも	in the first place; to begin with
+むしろ	むしろ	rather; better
 無一文	むいちもん	penniless
-貸し付け	かしつけ	loan
+携える	たずさえる	to carry with one
+引き連れる	ひきつれる	to bring along
+頼る	たよる	to rely on; to depend on
 発言権	はつげんけん	a say; the right to speak
+貸し付け	かしつけ	loan
+増す	ます	to increase; to grow
 返済	へんさい	repayment
+懐が痛む	ふところがいたむ	to hurt one’s purse
+求める	もとめる	to seek; to ask for
+懐	ふところ	one’s pocket
+仕掛け	しかけ	mechanism, how it works
+反する	はんする	to be contrary to; to be inconsistent with
 名案	めいあん	great idea
-勇者	ゆうしゃ	hero; brave one
+提案	ていあん	proposal; proposition
+使い道	つかいみち	use, way to spend
+現場	げんば	actual spot; scene
+会議	かいぎ	meeting; conference
+終了	しゅうりょう	end; close
+邪魔	じゃま	hindrance; in the way
+文句	もんく	complaint; grumbling
+地名	ちめい	place name
+隣人	りんじん	neighbour
+役人	やくにん	official
 御使い	みつかい	divine messenger
 祀る	まつる	to enshrine
-署名	しょめい	signature
+届け	とどけ	registration, formal notice
+書く	かく	to write; to compose
+公式な書類	こうしきなしょるい	official document
+謹んで	つつしんで	respectfully
+ついで	ついで	while one is at it
+届出	とどけで	registration, formal notice
+謹む	つつしむ	to be careful; to be discreet
+見習い	みならい	apprentice
+同じく	おなじく	similarly; same
+形式	けいしき	format
+施設	しせつ	facilities
+一覧	いちらん	list
 名簿	めいぼ	register of names
+更に	さらに	furthermore; again
+充実	じゅうじつ	enriching, filling out
+改めて	あらためて	once again; formally
+差別	さべつ	discrimination
+大望	たいもう	great ambition
+全力	ぜんりょく	all one's power; one's utmost
+坊や	ぼうや	boy; sonny
+見届ける	みとどける	to see through to the end
+まとまる	まとまる	to find resolution; to be settled
+盛大	せいだい	on a grand scale
+盛り上がる	もりあがる	to get lively; to swell
+楽しみ	たのしみ	enjoyment; pleasure
+くるみ	くるみ	walnut
+パン	パン	bread
+たくさん	たくさん	a lot; lots
+日々	ひび	every day; daily
+続く	つづく	to continue; to last
+あふれる	あふれる	to overflow; to brim over

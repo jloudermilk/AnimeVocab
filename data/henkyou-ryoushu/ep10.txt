@@ -1,51 +1,234 @@
 @episode 10
+# Words that come up more than once in this episode
+兄貴	あにき	big brother (familiar)
+店	みせ	store; shop
+伯父	おじ	uncle (parent's older brother)
+真っ当	まっとう	honest; proper
+読み書き	よみかき	reading and writing
+昔	むかし	olden days; former
+幼い	おさない	very young; little
+突然	とつぜん	abrupt; sudden
+聞かす	きかす	to tell; to let hear
+神官長	しんかんちょう	head priest
+古道派	こどうは	Old Way faction
+新道派	しんどうは	New Way faction
+なくなる	なくなる	to disappear; to be gone
+旦那	だんな	master; husband; sir
+決まる	きまる	to be decided; to be settled
+指輪	ゆびわ	(finger) ring
+買う	かう	to buy; to purchase
+プロポーズ	プロポーズ	(marriage) proposal
+普通	ふつう	normal; ordinary
+男の子	おとこのこ	boy; son
+ふさわしい	ふさわしい	worthy, suitable
+勝負どころ	しょうぶどころ	the make-or-break moment
+可愛い	かわいい	cute; adorable
+ドレス	ドレス	dress
+長	おさ	chief; head
+互い	たがい	each other
+譲る	ゆずる	to give way; to hand over
+選ぶ	えらぶ	to choose; to select
+歌	うた	song
+指導者	しどうしゃ	leader
+諦める	あきらめる	to give up; to abandon
+一切	いっさい	(not) at all; everything
+女の子	おんなのこ	girl; daughter
+引き留める	ひきとめる	to try to keep someone from leaving
+卵	たまご	egg
+かえる	かえる	to hatch (孵る)
+ヒナ	ヒナ	chick; young bird
+追い掛ける	おいかける	to chase; to run after
+働き者	はたらきもの	hard worker; hardworking person
+飢える	うえる	to starve; to be famished
+# Words that come up once
+戦後	せんご	postwar period; period after Second World War
 復興	ふっこう	reconstruction	戦後復興 = post-war reconstruction
+進める	すすめる	to move forward; to proceed with
 拡充	かくじゅう	expansion
+注力	ちゅうりょく	concentrating effort
 そっちのけ	そっちのけ	ignoring; setting aside
+ご執心	ごしゅうしん	fixated on
 反省の色	はんせいのいろ	sign of remorse
+遠方	えんぽう	long way; distant place
+移送	いそう	transfer (of a person)
+支持を表明する	しじをひょうめいする	to declare support
+前々	まえまえ	a long time ago; long before now
+評判	ひょうばん	reputation
 選択肢	せんたくし	option
+当初	とうしょ	beginning; start
+措置	そち	measure; step
+反対	はんたい	opposition; resistance
 寛容	かんよう	tolerant
+態度	たいど	attitude; manner
+厳しい	きびしい	strict; tough
+当たる	あたる	to be hit; to strike
 引き合いに出す	ひきあいにだす	to cite as an example
 功を奏する	こうをそうする	to prove effective
+土産	みやげ	local specialty or souvenir bought as a gift while travelling
+帰参	きさん	returning home (formal)
 頃合い	ころあい	the right time
+最近	さいきん	recently; lately
+夏バテ	なつバテ	summer fatigue
+不良	ふりょう	bad; poor
+出産	しゅっさん	giving birth
+近い	ちかい	near; close
+ご飯	ごはん	cooked rice
+偉い	えらい	great; excellent
+習慣	しゅうかん	habit
 思いやり	おもいやり	consideration for others
-伯父	おじ	uncle (parent's older brother)
+迎える	むかえる	to welcome; to go to meet
+知り合い	しりあい	acquaintance
+相変わらず	あいかわらず	same as ever
+母親	ははおや	mother
 孤児院	こじいん	orphanage
-真っ当	まっとう	honest; proper
+先生	せんせい	teacher; instructor
+親しみ	したしみ	intimacy; affection
+以前	いぜん	before; formerly
 一目置く	いちもくおく	to acknowledge someone's superiority
+集まる	あつまる	to gather; to collect
+勉強	べんきょう	study
+減る	へる	to decrease; to diminish
+信用	しんよう	trust
+回す	まわす	to turn; to rotate
+助け合う	たすけあう	to help each other; to cooperate
+特別	とくべつ	special; particular
 かしこまる	かしこまる	to be stiff and formal
+土地	とち	plot of land; lot
+ゆっくり	ゆっくり	slowly; unhurriedly
 行方知れず	ゆくえしれず	whereabouts unknown
+さまざま	さまざま	various; varied
 輪をかける	わをかける	to be even more so
-神官長	しんかんちょう	head priest
+雑用	ざつよう	odd jobs
+説明	せつめい	explanation; exposition
 本拠地	ほんきょち	headquarters
 内輪もめ	うちわもめ	infighting
+旧来	きゅうらい	traditional; from ancient times
+教えを乞う	おしえをこう	to ask to be taught
+解釈	かいしゃく	interpretation
+利用	りよう	use; utilization
+解決	かいけつ	settlement; solution
 聖地	せいち	holy land
 赴く	おもむく	to go to; to head for
-教えを乞う	おしえをこう	to ask to be taught
+腐り果てる	くさりはてる	to rot through
+旅	たび	travel; trip
+長旅	ながたび	long trip
+消息をつかむ	しょうそくをつかむ	to get word of someone
 よりにもよって	よりにもよって	of all things
+消える	きえる	to go out; to vanish
+馬鹿面	ばかづら	stupid face
 勘弁する	かんべんする	to let off; to forgive
+すっかり	すっかり	all; completely
+腐る	くさる	to rot; to go bad
+ようやく	ようやく	finally; at last
+戦地	せんち	battlefield; war zone
+人殺し	ひとごろし	murder; murderer
+励む	はげむ	to work hard at
+大地	だいち	ground; earth
+義理の	ぎりの	-in-law
+満足	まんぞく	satisfaction; contentment
 他人行儀	たにんぎょうぎ	formal like a stranger
+お嫁さん面	およめさんづら	acting like the wife
+しれっと	しれっと	as if nothing were amiss
+誕生	たんじょう	birth; creation
 ねだる	ねだる	to pester for
+ませた	ませた	precocious
+澄む	すむ	to become clear; to become transparent
 至らない	いたらない	falling short
 生涯を懸ける	しょうがいをかける	to stake one's whole life
+至る	いたる	to reach	〜に至っては = as for
+証明	しょうめい	proof
+言い返す	いいかえす	to talk back; to answer back
+責める	せめる	to condemn; to blame
 激情	げきじょう	violent emotion
-勝負どころ	しょうぶどころ	the make-or-break moment
+ゆえ	ゆえ	reason; because of
+きらびやか	きらびやか	gorgeous, dazzling
+動く	うごく	to move; to stir
+服	ふく	clothes
+着る	きる	to wear; to put on
 なじむ	なじむ	to settle in; to fit in
+悪漢	あっかん	villain
 誘拐	ゆうかい	kidnapping
-長	おさ	chief; head
-譲る	ゆずる	to give way; to hand over
+強いる	しいる	to force on
+近々	ちかぢか	before long
+処刑	しょけい	execution
+脱走	だっそう	desertion
+緊張	きんちょう	tension; mental strain
+安易	あんい	too easy, facile
+美しい	うつくしい	beautiful; pretty
+響き	ひびき	echo; reverberation
+勇ましい	いさましい	valiant
+訴えかける	うったえかける	to appeal to
 導く	みちびく	to lead; to guide
+構成	こうせい	composition; construction
 方針	ほうしん	policy; course
-指導者	しどうしゃ	leader
+感じ取る	かんじとる	to perceive; to sense
+合唱	がっしょう	singing in chorus
+最終	さいしゅう	last; final
+多数	たすう	large number; many
+真っ先	まっさき	the head; the foremost
+物の道理	もののどうり	the way things should be
+優劣	ゆうれつ	which is better
+左右する	さゆうする	to decide the fate of
 身内びいき	みうちびいき	favouring one's own family
+衰える	おとろえる	to weaken
+いきなり	いきなり	abruptly; suddenly
+戦況	せんきょう	state of the battle
 覆る	くつがえる	to be overturned
+同調	どうちょう	joining in, falling into line
+太眉	ふとまゆ	thickened eyebrows
+抜く	ぬく	to pull out; to draw out
+すがすがしい	すがすがしい	refreshing
 未熟	みじゅく	immature; unskilled
+乗り気	のりき	keen; enthusiastic
+甲斐性	かいしょう	ability to provide; resourcefulness
+ちなむ	ちなむ	to be named after, be connected with
 わだかまり	わだかまり	lingering ill feeling
-引き留める	ひきとめる	to try to keep someone from leaving
+そろそろ	そろそろ	soon; it's about time
+確認	かくにん	confirmation; verification
 独り立ち	ひとりだち	standing on one's own feet
+投げ出す	なげだす	to abandon
+叱り飛ばす	しかりとばす	to give a good scolding
+別れ	わかれ	parting; separation
+世界	せかい	the world; society
+狭い	せまい	narrow; confined
+じき	じき	soon; before long
+寂しい	さびしい	lonely; lonesome
+無駄	むだ	waste; pointless
 余生	よせい	the rest of one's life
+口が回る	くちがまわる	to be a smooth talker
+担当	たんとう	being in charge; being responsible
+達者	たっしゃ	skilled; in good health
+ガチョウ	ガチョウ	goose
+達者でな	たっしゃでな	take care (farewell)
+夕食	ゆうしょく	evening meal; dinner
 見分ける	みわける	to tell apart
+今朝	けさ	this morning
+夢中	むちゅう	absorbed in; immersed in
+程度	ていど	degree; amount
+下がる	さがる	to step back; to go down
+場合	ばあい	case; situation
+微塵も	みじんも	not in the slightest
+見回り	みまわり	patrolling; one's rounds
+皮肉	ひにく	sarcasm
 穀つぶし	ごくつぶし	good-for-nothing; freeloader
+苦しい	くるしい	painful; difficult
+過去	かこ	the past; bygone days
+貧しい	まずしい	poor; needy
+長男	ちょうなん	eldest son; first-born son
+有り様	ありさま	state; condition
 貢ぐ	みつぐ	to lavish money on (a lover)
+挙げ句	あげく	on top of all that, in the end
+借金	しゃっきん	debt
+妹	いもうと	younger sister
+平気	へいき	unbothered; fine
 境遇	きょうぐう	circumstances in life
+白馬の王子様	はくばのおうじさま	prince on a white horse
+現れる	あらわれる	to appear; to come in sight
+運命	うんめい	fate; destiny
+例える	たとえる	to compare (something) to; to liken
+例え	たとえ	metaphor
+てつ	てつ	iron
 悪徳	あくとく	corrupt; wicked	悪徳領主 = wicked lord
+いっそ	いっそ	might as well; rather
+獣	けもの	beast
+食う	くう	to eat

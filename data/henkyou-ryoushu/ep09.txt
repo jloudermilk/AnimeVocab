@@ -1,51 +1,232 @@
 @episode 9
-臆病	おくびょう	timid
-鞍	くら	saddle
-謹慎処分	きんしんしょぶん	suspension as punishment
-代理	だいり	substitute; proxy
+# Words that come up more than once in this episode
+テカテカ	テカテカ	shiny; glistening
+じっとり	じっとり	damp; clammy
+今回	こんかい	this time; now
 血無し	ちなし	bloodless: beast-people with few animal traits	invented term
-冷遇	れいぐう	cold treatment
+獣	けもの	beast
+残す	のこす	to leave
+いかが	いかが	how about
+買う	かう	to buy; to purchase
+工芸品	こうげいひん	craftwork
+追加	ついか	addition; supplement
+首飾り	くびかざり	necklace
+ガチョウ	ガチョウ	goose
+ひも	ひも	string; cord
+水場	みずば	watering place
+骨	ほね	bone
+かけら	かけら	fragment
+コツ	コツ	knack; trick
+完成	かんせい	complete; completion
+里帰り	さとがえり	visit to one's parents' home
+思い出す	おもいだす	to recall; to remember
+食事	しょくじ	meal; dinner
+むつまじい	むつまじい	affectionate; close
+情	じょう	affection, feeling
+贈る	おくる	to give; to present
+布	ぬの	cloth
+交換	こうかん	exchange; interchange
+向こう	むこう	opposite side; other side
+あいさつ	あいさつ	greeting; paying respects
+手伝う	てつだう	to help; to assist
+たたく	たたく	to hit; to slap
+祝いの品	いわいのしな	congratulatory gift
+途端	とたん	just as; the moment
+新婦	しんぷ	bride
+寝具	しんぐ	bedding
+新婚	しんこん	newly-wed; newly married
+祝宴	しゅくえん	celebration feast
+門出	かどで	setting out on a new life
+料理	りょうり	cooking; cookery
+クルミ	クルミ	walnut
+パン	パン	bread
+# Words that come up once
+遠い	とおい	far; distant
+西	にし	west
+臆病	おくびょう	timid
+慎重	しんちょう	cautious
+まるで	まるで	just like; completely
+散歩	さんぽ	walk; stroll
+鞍	くら	saddle
+乗せる	のせる	to place on
+何者	なにもの	who; what kind of person
+多分	たぶん	perhaps; probably
+申す	もうす	to say; to be called (humble)
+謹慎処分	きんしんしょぶん	suspension as punishment
+処分	しょぶん	punishment, disposal
+代理	だいり	substitute; proxy
+募集	ぼしゅう	recruitment; invitation
+依頼	いらい	request; commission
+宣伝	せんでん	publicity
+一部	いちぶ	one part; one portion
+特徴	とくちょう	feature; trait
+身体	からだ	body
+能力	のうりょく	ability; faculty
 懐深い	ふところぶかい	big-hearted
+冷遇	れいぐう	cold treatment
+懐	ふところ	one’s pocket
+移る	うつる	to move; to transfer
+解放	かいほう	release
+保護	ほご	protection
+熱心	ねっしん	zealous; enthusiastic
+豊か	ゆたか	abundant; wealthy
+整備	せいび	building and maintaining
+商売	しょうばい	trade; business
+仕込む	しこむ	to train someone in
+交易	こうえき	trade
 拠点	きょてん	base; hub
 本題	ほんだい	the main topic
 商い	あきない	trade; business
+日用品	にちようひん	daily necessities
+器	うつわ	vessel, dish
 見繕う	みつくろう	to pick out suitable items
-工芸品	こうげいひん	craftwork
+膨れる	ふくれる	to swell; to expand
+再び	ふたたび	again; once more
+商う	あきなう	to trade in; to deal in
 上客	じょうきゃく	valued customer
-首飾り	くびかざり	necklace
+品物	しなもの	goods; article
+冗談	じょうだん	jest; joke
+予算	よさん	estimate; budget
+干物	ひもの	dried fish
 燻製	くんせい	smoked food
+本物	ほんもの	genuine article; real thing
+酒だる	さかだる	cask of liquor
 破産	はさん	bankruptcy
+追い掛ける	おいかける	to chase; to run after
 相場	そうば	going rate
+商品	しょうひん	commodity; article of commerce
+特別	とくべつ	special; particular
+安い	やすい	cheap; inexpensive
+値段	ねだん	price; cost
 据え置き	すえおき	leaving (a price) unchanged
 懐妊	かいにん	conception; pregnancy (formal)
 まじない	まじない	charm; spell
+衣装	いしょう	clothing; costume
+着る	きる	to wear; to put on
+種類	しゅるい	variety; kind
+殿方	とのがた	gentlemen
 商談	しょうだん	business negotiation
 上手	うわて	the better one; having the upper hand	read うわて here, not じょうず
+運ぶ	はこぶ	to carry; to transport
+飼う	かう	to keep; to have
+飼育小屋	しいくごや	animal shed
+掘る	ほる	to dig; to excavate
+空く	あく	to open
+木箱	きばこ	wooden box; wooden crate
+空ける	あける	to open; to unwrap
 肌身離さず	はだみはなさず	always on one's person
+通す	とおす	to stick through; to force through
+下げる	さげる	to hang; to suspend
+離す	はなす	to let go; to separate
 手放す	てばなす	to part with
+思い出	おもいで	memories; recollections
+記念	きねん	commemoration; celebration
+自ら	みずから	oneself; personally
+欲する	ほっする	to want; to desire
+丁寧	ていねい	polite; courteous
+削る	けずる	to shave; to sharpen
 埋め込む	うめこむ	to set into; to embed
-里帰り	さとがえり	visit to one's parents' home
+山	やま	mountain; hill
+先ほど	さきほど	a short while ago; a moment ago
+読む	よむ	to read
+言いかける	いいかける	to start to say; to attempt to say
+並べる	ならべる	to line up; to set up
+屋根	やね	roof
+共同	きょうどう	doing together; sharing
+調理	ちょうり	cooking; food preparation
 伝言	でんごん	message
-むつまじい	むつまじい	affectionate; close
+大きめ	おおきめ	largish; biggish
+建て直す	たてなおす	to rebuild; to reconstruct
+いい仲	いいなか	a couple, romantically involved
+詳しい	くわしい	detailed; full
 当人	とうにん	the person concerned
 早まる	はやまる	to be hasty
 先方	せんぽう	the other party
+適当	てきとう	suitable
+教わる	おそわる	to be taught; to learn
+人間技	にんげんわざ	something humanly possible
+参考	さんこう	reference; consultation
+進む	すすむ	to advance; to go forward
+許し	ゆるし	pardon; forgiveness
+領主代行	りょうしゅだいこう	acting lord
+出席	しゅっせき	attendance; presence
+務める	つとめる	to serve as
+不在	ふざい	absence
 宴席	えんせき	banquet
+開く	ひらく	to open
+出発	しゅっぱつ	departure
+獣寄せ	けものよせ	beast lure
 こだわる	こだわる	to insist on; to be particular about
+仕留める	しとめる	to bring down (prey)
 上出来	じょうでき	well done
 築き上げる	きずきあげる	to build up
 素直	すなお	without resistance; honest
+旦那	だんな	master; husband; sir
+頬	ほお	cheek
+覚ます	さます	to wake	目を覚ます
+悲しむ	かなしむ	to be sad; to mourn for
 程々	ほどほど	in moderation
-寝具	しんぐ	bedding
-新郎	しんろう	groom
-新婦	しんぷ	bride
+急ぐ	いそぐ	to hurry; to rush
+目標	もくひょう	goal; target
+達する	たっする	to reach; to get to
+じき	じき	soon; before long
+上等	じょうとう	superior; first-class
+ちょうど	ちょうど	exactly; precisely
+軍勢	ぐんぜい	army, forces
 打ち負かす	うちまかす	to defeat
+驚かす	おどろかす	to surprise; to frighten
+子作り	こづくり	making babies
 腕が鳴る	うでがなる	to itch to show one's skill
-祝宴	しゅくえん	celebration feast
+職人	しょくにん	craftsman
+見いだす	みいだす	to find out; to discover
+愛する	あいする	to love
+行う	おこなう	to perform; to do
+伝統	でんとう	tradition
+聖人	せいじん	saint
+一字一句	いちじいっく	word for word
+幼い	おさない	very young; little
+たたき込む	たたきこむ	to drill into someone
+間違える	まちがえる	to make a mistake; to commit an error
 暗唱	あんしょう	reciting from memory
-門出	かどで	setting out on a new life
+集まる	あつまる	to gather; to collect
+存分	ぞんぶん	to one's heart's content; as much as one wants
+祝福	しゅくふく	blessing
+豪華	ごうか	extravagant; lavish
+間に合う	まにあう	to be in time
+行儀が悪い	ぎょうぎがわるい	bad-mannered
+祝う	いわう	to celebrate; to congratulate
+あふれる	あふれる	to overflow; to brim over
+築く	きずく	to build; to construct
+懸命	けんめい	earnest	一生懸命 = with all one's might
+苦手	にがて	poor; weak
+文化	ぶんか	culture; civilization
+習う	ならう	to take lessons in; to be taught
+せっかく	せっかく	specially; having gone to the trouble
+配る	くばる	to distribute; to hand out
 見計らう	みはからう	to choose the right moment
+提案	ていあん	proposal; proposition
+新郎	しんろう	groom
+さらに	さらに	furthermore; again
+集める	あつめる	to collect; to assemble
+詩	し	poem
+書く	かく	to write; to compose
+どうぞ	どうぞ	please; kindly
+受け取る	うけとる	to receive; to get
+女衆	おんなしゅう	women
 贅を尽くす	ぜいをつくす	to spare no expense
+見直す	みなおす	to see in a new light; to think better of	見直したぞ
+安産祈願	あんざんきがん	prayer for safe childbirth
 子宝	こだから	the blessing of children
 刺繍	ししゅう	embroidery
+入り	いり	entering
+片付ける	かたづける	to tidy up; to put in order
+布団	ふとん	futon; Japanese bedding consisting of a mattress and a duvet
+昼日中	ひるひなか	broad daylight
+終了	しゅうりょう	end; close
+方々	かたがた	people (polite)
+見ず知らず	みずしらず	complete stranger
+同行	どうこう	travelling together
 育ての親	そだてのおや	the parent who raised one
+老人	ろうじん	old person; senior citizen
+旅	たび	travel; trip
+放つ	はなつ	to fire; to shoot

@@ -1,51 +1,189 @@
 @episode 1
+# Words that come up more than once in this episode
+集める	あつめる	to collect; to assemble
+まずい	まずい	bad (situation); bad-tasting
+立つ	たつ	to stand
+探す	さがす	to search for; to look for
+昨日	きのう	yesterday
+口癖	くちぐせ	favourite saying
+自覚	じかく	awareness
+才能	さいのう	talent
+決まる	きまる	to be decided; to be settled
+褒める	ほめる	to praise; to commend
+獣	けもの	beast
+量	りょう	quantity; amount
+交換	こうかん	exchange; interchange
+得意	とくい	good at; one's forte
+運ぶ	はこぶ	to carry; to transport
+男衆	おとこしゅう	the menfolk
+働き者	はたらきもの	hard worker; hardworking person
+機嫌	きげん	mood
+職人	しょくにん	craftsman
+狙う	ねらう	to aim at; to target
+昔	むかし	olden days; former
+辺り	あたり	(in the) neighbourhood; neighborhood
+亀	かめ	turtle; tortoise
+そろそろ	そろそろ	soon; it's about time
+直る	なおる	to get mended; to be repaired
+割れる	われる	to crack; to break
+# Words that come up once
+半ば	なかば	middle; halfway
+無理やり	むりやり	forcibly; against one's will
+馬車	ばしゃ	horse-drawn carriage
+乗せる	のせる	to place on
+降りる	おりる	to descend; to go down
+成り上がる	なりあがる	to rise (suddenly) in the world
 成り上がり者	なりあがりもの	upstart
-目録	もくろく	inventory; list of granted items
+似合い	にあい	well-matched; becoming
+範囲	はんい	extent; scope
+地図	ちず	map
 賜る	たまわる	to be granted (by a superior)
+活躍する	かつやくする	to distinguish oneself
+目録	もくろく	inventory; list of granted items
 務め	つとめ	duty
+ありがたい	ありがたい	grateful; thankful
+泥水をすする	どろみずをすする	to sip muddy water
+相当	そうとう	considerable; quite
+歩く	あるく	to walk
+見当たる	みあたる	to be found
 粘る	ねばる	to hold out; to persevere
 野垂れ死に	のたれじに	dying by the roadside
+否定	ひてい	denial; negation
 無学	むがく	uneducated
 足を踏み入れる	あしをふみいれる	to set foot in
 初対面	しょたいめん	first meeting
 断言する	だんげんする	to declare; to state flatly
+はっきり	はっきり	clearly; plainly
+たとえ	たとえ	even if
+黙る	だまる	to be silent; to say nothing
+歩き回る	あるきまわる	to walk about; to walk to and fro
+見逃す	みのがす	to miss; to overlook
 よそ者	よそもの	outsider
-いきさつ	いきさつ	how things came about
+尋ねる	たずねる	to ask; to enquire
+面白い	おもしろい	interesting; fascinating
+務める	つとめる	to serve as
+焦る	あせる	to be in a hurry; to be impatient
+途中	とちゅう	on the way; en route
 物心がつく	ものごころがつく	to become old enough to remember things
-口癖	くちぐせ	favourite saying
+命ずる	めいずる	to order; to command
+いきさつ	いきさつ	how things came about
 流行り病	はやりやまい	epidemic
-日銭	ひぜに	daily earnings
 報奨金	ほうしょうきん	bounty; reward money
+まとめ上げる	まとめあげる	to compile; to bring together
+清掃	せいそう	cleaning; clean-up
+日銭	ひぜに	daily earnings
 志願兵	しがんへい	volunteer soldier
+恥じる	はじる	to feel ashamed
+必死	ひっし	desperate
+敵国	てきこく	enemy nation
+隣町	となりまち	neighboring town; neighbouring town
+成果	せいか	(good) result; outcome
+隣人	りんじん	neighbour
+手助け	てだすけ	a help; assistance
+長年	ながねん	long time; many years
 支配権	しはいけん	right of control
 対立する	たいりつする	to be in conflict with
+珍しい	めずらしい	unusual; rare
+巡る	めぐる	to go around
 戦	いくさ	battle; war
+負ける	まける	to lose; to be defeated
+逃げ出す	にげだす	to run away; to flee
 蓄える	たくわえる	to store up
+全体	ぜんたい	whole; entirety
 気配	けはい	presence; sign of someone
+消す	けす	to erase; to delete
+正直者	しょうじきもの	honest person
+場合	ばあい	case; situation
+無害	むがい	harmless
+幸福	こうふく	happiness; well-being
+恵み	めぐみ	blessing
+もたらす	もたらす	to bring; to take
 濁る	にごる	to become cloudy	the soul colour clouds when someone lies
-当座	とうざ	for the time being
+納得	なっとく	consent; assent
+応援	おうえん	support; cheering on
 世話係	せわがかり	person in charge of looking after someone
 解体する	かいたいする	to dismantle
+当座	とうざ	for the time being
+おくれる	おくれる	to be late; to be delayed
+衝突	しょうとつ	collision; crash
+教わる	おそわる	to be taught; to learn
+組み立て	くみたて	construction; framework
+出来上がる	できあがる	to be completed; to be finished
+避ける	さける	to avoid
+危機	きき	crisis; critical situation
+迫る	せまる	to approach; to draw near
+流れ	ながれ	flow; stream
 つがい	つがい	breeding pair
 繁殖	はんしょく	breeding
+収入	しゅうにゅう	income; receipts
+ついで	ついで	while one is at it
+状態	じょうたい	state; condition
 飢え死に	うえじに	starving to death
 粉末	ふんまつ	powder
+振りまく	ふりまく	to scatter; to sprinkle
+香り	かおり	aroma; fragrance
 嗅ぎつける	かぎつける	to sniff out
-獣	けもの	beast
+寄る	よる	to approach; to draw near
+毛皮	けがわ	fur, pelt
+次第	しだい	depending on
+何しろ	なにしろ	at any rate; anyhow
 本能	ほんのう	instinct
 力任せ	ちからまかせ	with brute force
-仕留める	しとめる	to bring down (prey)
+振り回す	ふりまわす	to wield; to brandish
+手段	しゅだん	means; way
+暴れる	あばれる	to act violently; to rage
 軽蔑	けいべつ	contempt
+視線	しせん	one's line of sight; one's gaze
+仕留める	しとめる	to bring down (prey)
+見直す	みなおす	to see in a new light; to think better of	見直したぞ
+暮れる	くれる	to get dark; to grow dark
+回収	かいしゅう	collecting, retrieving
 甲斐性	かいしょう	ability to provide; resourcefulness
-結納品	ゆいのうひん	betrothal gifts
 価値観	かちかん	values
+結納品	ゆいのうひん	betrothal gifts
+飢える	うえる	to starve; to be famished
+美人	びじん	beautiful woman
+多め	おおめ	somewhat larger; quite a lot
+一切	いっさい	(not) at all; everything
+朝食	ちょうしょく	breakfast
+手間	てま	time; labour
 井戸	いど	well
 厠	かわや	toilet	old word
-対価	たいか	payment in return
 魔石	ませき	magic stone	from a monster's heart
+対価	たいか	payment in return
+心臓	しんぞう	heart
+売れる	うれる	to sell
+魔物	まもの	demon; devil
+退屈	たいくつ	tedium; boredom
+楽しい	たのしい	enjoyable; fun
+体毛	たいもう	body hair, wool
+重要	じゅうよう	important; momentous
 身支度	みじたく	getting dressed and ready
+干し肉	ほしにく	dried meat; jerky
+毛布	もうふ	blanket
+追いつく	おいつく	to catch up; to draw level
+急ぐ	いそぐ	to hurry; to rush
+化粧	けしょう	make-up
+家事	かじ	housework; domestic chores
 手に負えない	てにおえない	too much to handle
+隠れる	かくれる	to hide; to be hidden
+硬い	かたい	hard; solid
+塞ぐ	ふさぐ	to stop up; to close up
 無謀	むぼう	reckless
+一撃	いちげき	a single blow
+繰り返す	くりかえす	to repeat; to do something over again
+驚く	おどろく	to be surprised; to be astonished
+隣国	りんごく	neighbouring country; neighboring country
+獅子	しし	lion
+異常	いじょう	strangeness; abnormality
+頑丈	がんじょう	sturdy
+軽い	かるい	light; feeling light
+損傷	そんしょう	damage
 修復	しゅうふく	repair; restoration
+続き	つづき	continuation; rest
 むしばむ	むしばむ	to eat away at
+寒い	さむい	cold
+悔しい	くやしい	vexing; annoying
+終わり	おわり	the end
+攻撃	こうげき	attack; assault
 誓う	ちかう	to vow

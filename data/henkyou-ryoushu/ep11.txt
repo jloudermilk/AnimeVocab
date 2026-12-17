@@ -1,51 +1,205 @@
 @episode 11
-救い出す	すくいだす	to rescue
-付け込む	つけこむ	to take advantage of
-噛み合う	かみあう	to mesh	噛み合ってない = talking past each other
+# Words that come up more than once in this episode
+貧しい	まずしい	poor; needy
+大人しい	おとなしい	quiet, meek
 可憐	かれん	sweet; lovely
-言い分	いいぶん	one's side of the story
-筋合い	すじあい	right; reason (to do something)
-思い込む	おもいこむ	to be convinced (wrongly)
-一理ある	いちりある	to have a point
+妹	いもうと	younger sister
 騙す	だます	to deceive
-人柄	ひとがら	character; personality
-惚れ込む	ほれこむ	to fall for completely
-白々しい	しらじらしい	transparently false
-詐欺	さぎ	fraud
-誤魔化す	ごまかす	to fake; to fool
+今更	いまさら	now, after all this time
+治す	なおす	to cure; to heal
+悪意	あくい	malice
+防ぐ	ふせぐ	to prevent; to block
 呪具	じゅぐ	magical charm or tool
-遭遇	そうぐう	encounter
-試作品	しさくひん	prototype
-出来損ない	できそこない	failure; reject
-取り越し苦労	とりこしぐろう	worrying over nothing
+弾く	はじく	to repel
+構う	かまう	to bother with
+遅い	おそい	slow; time-consuming
+泊める	とめる	to put up for the night
+楽しい	たのしい	enjoyable; fun
+伯父	おじ	uncle (parent's older brother)
+天気	てんき	weather; the elements
+ゆっくり	ゆっくり	slowly; unhurriedly
 見下す	みくだす	to look down on
-捕食	ほしょく	preying on
-回りくどい	まわりくどい	roundabout
-尋常	じんじょう	ordinary	尋常じゃない = out of the ordinary
-ひるむ	ひるむ	to flinch
-追撃	ついげき	pursuit attack
-うかつ	うかつ	careless
-至近距離	しきんきょり	point-blank range
-打つ手がない	うつてがない	to be out of options
-好都合	こうつごう	convenient
+トンボ	トンボ	dragonfly
+身体	からだ	body
+仕留める	しとめる	to bring down (prey)
+服	ふく	clothes
+吹く	ふく	to blow; to breathe (fire)
+当てる	あてる	to hit
 頭が上がらない	あたまがあがらない	to be unable to stand up to someone
 変わり者	かわりもの	oddball	spoken as 変わりモン
-深手	ふかで	serious wound
-消毒	しょうどく	disinfection
-突き放す	つきはなす	to push away; to be cold on purpose
-まどろっこしい	まどろっこしい	irritatingly slow
-察する	さっする	to sense; to pick up on
 退治	たいじ	extermination; slaying
 主	あるじ	master
+候補	こうほ	candidate	族長候補 = candidate for chief
+神々	かみがみ	gods
+適す	てきす	to be suited
+たまに	たまに	occasionally; once in a while
+腰	こし	lower back; waist
+魚	さかな	fish
+釣れる	つれる	to catch (fish)
+# Words that come up once
+救い出す	すくいだす	to rescue
+悪徳	あくとく	corrupt; wicked	悪徳領主 = wicked lord
+付け込む	つけこむ	to take advantage of
+無理やり	むりやり	forcibly; against one's will
+恐ろしい	おそろしい	terrible; dreadful
+噛み合う	かみあう	to mesh	噛み合ってない = talking past each other
+侮辱	ぶじょく	insult
+状況	じょうきょう	situation
+以前	いぜん	before; formerly
+卑怯	ひきょう	cowardly; unfair
+暴力	ぼうりょく	violence
+言い分	いいぶん	one's side of the story
+筋合い	すじあい	right; reason (to do something)
+親子	おやこ	parent and child
+思い込む	おもいこむ	to be convinced (wrongly)
+一理ある	いちりある	to have a point
+くどい	くどい	tediously repetitive
+人柄	ひとがら	character; personality
+惚れ込む	ほれこむ	to fall for completely
+ほれ込む	ほれこむ	to be charmed by
+散々	さんざん	thoroughly; badly
+苦しめる	くるしめる	to torment; to pain
+白々しい	しらじらしい	transparently false
+病気	びょうき	illness; disease
+前例	ぜんれい	precedent
+詐欺	さぎ	fraud
+赤い	あかい	red; crimson
+しょせん	しょせん	after all, in the end
+誤魔化す	ごまかす	to fake; to fool
+生まれつく	うまれつく	to be born; to be born
+詳しい	くわしい	detailed; full
+夕食	ゆうしょく	evening meal; dinner
+泊まる	とまる	to stay at
+遭遇	そうぐう	encounter
+断り	ことわり	notice; notification
+余裕	よゆう	room to spare
+試作品	しさくひん	prototype
+出来損ない	できそこない	failure; reject
+体格	たいかく	build, physique
+包む	つつむ	to wrap up; to pack
+情	じょう	affection, feeling
+取り越し苦労	とりこしぐろう	worrying over nothing
+覚める	さめる	to wake; to wake up
+妙	みょう	strange; odd
+予感	よかん	premonition
+訳もなく	わけもなく	for no reason
+努力	どりょく	effort; exertion
+冗談	じょうだん	jest; joke
+残す	のこす	to leave
+巨大	きょだい	huge; gigantic
+狙う	ねらう	to aim at; to target
+手足	てあし	hands and feet; limbs
+奪う	うばう	to take by force
+捕食	ほしょく	preying on
+回りくどい	まわりくどい	roundabout
+軽い	かるい	light; feeling light
+一撃	いちげき	a single blow
+鋭い	するどい	sharp; pointed
+尋常	じんじょう	ordinary	尋常じゃない = out of the ordinary
+せめて	せめて	at least
+ひるむ	ひるむ	to flinch
+同じ	おなじ	same; identical
+慣れる	なれる	to get used to; to grow accustomed to
+限界	げんかい	limit; bound
+固い	かたい	hard; solid
+追撃	ついげき	pursuit attack
+うかつ	うかつ	careless
+接近	せっきん	approach
+至近距離	しきんきょり	point-blank range
+上空	じょうくう	the sky above
+打つ手がない	うつてがない	to be out of options
+惹かれる	ひかれる	to be drawn to
+好都合	こうつごう	convenient
+に越したことはない	にこしたことはない	nothing would be better than
+好む	このむ	to like; to prefer
+吸う	すう	to suck; to breathe in
+越す	こす	to cross over; to go across
+試し	ためし	trial	試しに = as a test
+投げつける	なげつける	to throw at; to throw something at a person
+デカい	デカい	huge; big
+当たる	あたる	to be hit; to strike
+損ねる	そこねる	to fail to; to harm	投げ損ねる = to botch a throw
+毎日	まいにち	every day
+時点	じてん	point in time; occasion
+深手	ふかで	serious wound
+消毒	しょうどく	disinfection
+弓矢	ゆみや	bow and arrow
+憧れる	あこがれる	to long for; to yearn after
+討伐	とうばつ	subjugation
+せいぜい	せいぜい	at best; do what little you can
+誇る	ほこる	to take pride in
+突き放す	つきはなす	to push away; to be cold on purpose
+思いやり	おもいやり	consideration for others
+厠	かわや	toilet	old word
+迷い込む	まよいこむ	to wander in
+朝	あさ	morning
+まどろっこしい	まどろっこしい	irritatingly slow
+察する	さっする	to sense; to pick up on
+こっそり	こっそり	stealthily
+命	めい	command
 下賜	かし	bestowal from a superior
+害する	がいする	to harm
+保護	ほご	protection
+努める	つとめる	to endeavour
+さっぱり	さっぱり	not at all; refreshed
+もうける	もうける	to make a profit
+悪用	あくよう	misuse
+類い	たぐい	kind; sort
 邪念	じゃねん	wicked thoughts
+たちまち	たちまち	in an instant; in a moment
 枯れる	かれる	to wither
 めまい	めまい	dizziness
+傷を負う	きずをおう	to be wounded
+休息	きゅうそく	rest
 幻	まぼろし	illusion
-候補	こうほ	candidate	族長候補 = candidate for chief
+見直す	みなおす	to see in a new light; to think better of	見直したぞ
+受け取り	うけとり	receiving; receipt
+証し	あかし	proof; token	友好の証し = token of friendship
 失態	しったい	blunder; disgrace
+止まり	とまり	stop; stoppage
+隣人	りんじん	neighbour
+利用	りよう	use; utilization
 対等	たいとう	on equal terms
+付き合う	つきあう	to associate with; to keep company with
 血縁	けつえん	blood relation
+全体	ぜんたい	whole; entirety
+経験	けいけん	experience
+学ぶ	まなぶ	to study; to learn
+気迫	きはく	force of spirit
 風格	ふうかく	presence; dignity
+政務	せいむ	affairs of government
+予定	よてい	plans; arrangement
+出発	しゅっぱつ	departure
+休み	やすみ	rest; recess
+直接	ちょくせつ	direct; immediate
+己の無力	おのれのむりょく	one’s own powerlessness
+抑える	おさえる	to keep within limits; to restrain
+情けない	なさけない	pathetic; shameful
+苦しむ	くるしむ	to suffer; to groan
+主人	しゅじん	head; proprietor
+見守る	みまもる	to watch over; to watch attentively
+山	やま	mountain; hill
+生い茂る	おいしげる	to grow thickly
+真偽	しんぎ	truth or falsehood
+定か	さだか	certain
+伝説	でんせつ	tradition; legend
+おわす	おわす	to be, exist (archaic honorific)
+湖	みずうみ	lake
+山側	やまがわ	mountain-side
+荒れる	あれる	to be stormy; to be rough
 氾濫	はんらん	flooding
+暑気払い	しょきばらい	beating the summer heat
+絶景	ぜっけい	magnificent view
+最適	さいてき	most suitable; optimum
+そっくり	そっくり	just like; spitting image
+冷たい	つめたい	cold; chilly
+漂う	ただよう	to drift, float
+大物	おおもの	big catch; big shot
+疲労回復	ひろうかいふく	recovery from fatigue
+タイミング	タイミング	timing
+効果	こうか	effect; effectiveness
+木の実	このみ	fruit of a tree; nut
 異変	いへん	something abnormal
+休める	やすめる	to rest; to suspend
+休憩	きゅうけい	rest; break
+十分	じゅうぶん	enough

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:31:34Z",
+  "generated": "2026-12-17T07:57:38Z",
   "shows": [
     {
       "id": "henkyou-ryoushu",
@@ -7,79 +7,79 @@
       "season": {
         "file": "season_common.txt",
         "title": "領民0人スタートの辺境領主様 Season 1 common words",
-        "words": 107
+        "words": 423
       },
       "episodes": [
         {
           "file": "ep01.txt",
           "title": "",
-          "words": 50,
+          "words": 186,
           "n": 1
         },
         {
           "file": "ep02.txt",
           "title": "",
-          "words": 50,
+          "words": 188,
           "n": 2
         },
         {
           "file": "ep03.txt",
           "title": "",
-          "words": 50,
+          "words": 192,
           "n": 3
         },
         {
           "file": "ep04.txt",
           "title": "",
-          "words": 50,
+          "words": 246,
           "n": 4
         },
         {
           "file": "ep05.txt",
           "title": "",
-          "words": 50,
+          "words": 207,
           "n": 5
         },
         {
           "file": "ep06.txt",
           "title": "",
-          "words": 50,
+          "words": 205,
           "n": 6
         },
         {
           "file": "ep07.txt",
           "title": "",
-          "words": 50,
+          "words": 244,
           "n": 7
         },
         {
           "file": "ep08.txt",
           "title": "",
-          "words": 50,
+          "words": 230,
           "n": 8
         },
         {
           "file": "ep09.txt",
           "title": "",
-          "words": 50,
+          "words": 229,
           "n": 9
         },
         {
           "file": "ep10.txt",
           "title": "",
-          "words": 50,
+          "words": 231,
           "n": 10
         },
         {
           "file": "ep11.txt",
           "title": "",
-          "words": 50,
+          "words": 202,
           "n": 11
         },
         {
           "file": "ep12.txt",
           "title": "",
-          "words": 50,
+          "words": 215,
           "n": 12
         }
       ]

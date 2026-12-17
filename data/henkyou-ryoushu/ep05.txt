@@ -1,51 +1,210 @@
 @episode 5
+# Words that come up more than once in this episode
 鉢植え	はちうえ	potted plant
+葉肥石	はごえいし	leaf-fertiliser stone	invented term
+獣	けもの	beast
+骨	ほね	bone
+砕く	くだく	to crush
+土	つち	soil
+混ぜる	まぜる	to mix; to stir
+野菜	やさい	vegetable
+試す	ためす	to attempt; to test
+森人	もりびと	forest folk
+同じ	おなじ	same; identical
+石ころ	いしころ	pebble; plain stone
+ともかく	ともかく	anyhow; anyway
+反応	はんのう	reaction; response
+生き物	いきもの	living thing; living creature
+馬車	ばしゃ	horse-drawn carriage
+砂漠	さばく	desert
+忍び込む	しのびこむ	to sneak in
+わざわざ	わざわざ	expressly; especially
+ネズミ	ネズミ	mouse; rat
+女性	じょせい	woman; female
+卑怯	ひきょう	cowardly; unfair
+謝る	あやまる	to apologize; to apologise
+謝罪	しゃざい	apology
+農具	のうぐ	farm tools
+贈る	おくる	to give; to present
+代金	だいきん	payment; price
+不要	ふよう	unnecessary; unneeded
+建築	けんちく	construction; architecture
+資材	しざい	building materials
+裕福	ゆうふく	wealthy
+人前	ひとまえ	in front of others
+寝かせる	ねかせる	to put to bed; to let rest
+種まき	たねまき	sowing
+かれる	かれる	to dry up (涸れる)
+掘る	ほる	to dig; to excavate
+得意	とくい	good at; one's forte
+隠しごと	かくしごと	secret
+悲しい	かなしい	sad; miserable
+質問	しつもん	question; inquiry
+# Words that come up once
 栽培	さいばい	cultivation
 作物	さくもつ	crops
+育つ	そだつ	to be raised; to be brought up
 畑作	はたさく	field farming
-葉肥石	はごえいし	leaf-fertiliser stone	invented term
-砕く	くだく	to crush
+詳しい	くわしい	detailed; full
+振る	ふる	to wave; to shake
 荒れ地	あれち	wasteland
-森人	もりびと	forest folk
+緑	みどり	green
+あふれる	あふれる	to overflow; to brim over
+伝え聞く	つたえきく	to learn by hearsay
+食糧事情	しょくりょうじじょう	the food situation
 疑わしい	うたがわしい	doubtful
+最大	さいだい	biggest; greatest
 コツ	コツ	knack; trick
-石ころ	いしころ	pebble; plain stone
+もともと	もともと	originally; by nature
+山	やま	mountain; hill
+芋	いも	potato; tuber
+子作り	こづくり	making babies
 携わる	たずさわる	to be involved in
 優秀	ゆうしゅう	excellent; gifted
+時折	ときおり	sometimes
+かすか	かすか	faint
+学ぶ	まなぶ	to study; to learn
+才能	さいのう	talent
+選ぶ	えらぶ	to choose; to select
+未来	みらい	the future
+明るい	あかるい	light; well-lit
+複数	ふくすう	plural; multiple
+けっこう	けっこう	quite; fairly
+何者	なにもの	who; what kind of person
+心強い	こころづよい	reassuring
+そろそろ	そろそろ	soon; it's about time
 従者	じゅうしゃ	attendant
+知り合い	しりあい	acquaintance
 大げさ	おおげさ	exaggerated
+後ろ	うしろ	back; behind
 荷車	にぐるま	cart
-忍び込む	しのびこむ	to sneak in
+白い	しろい	white
+妙	みょう	strange; odd
+正体	しょうたい	true character; true form
+荷台	にだい	cargo bed
+動く	うごく	to move; to stir
+積む	つむ	to pile up; to stack
+捕まる	つかまる	to be caught; to be arrested
 故郷	こきょう	homeland
-砂漠	さばく	desert
+向き	むき	direction; orientation
+知恵	ちえ	wisdom; wit
+文字	もじ	letter; character
+降りる	おりる	to descend; to go down
+名誉	めいよ	honour
 誇り	ほこり	pride
+取り戻す	とりもどす	to take back; to regain
+作戦	さくせん	tactics; strategy
 貧弱	ひんじゃく	feeble
+格上	かくうえ	higher in rank
+うそつき	うそつき	liar; fibber
+正しい	ただしい	right; correct
+行う	おこなう	to perform; to do
+思い知る	おもいしる	to realize; to realise
+手段	しゅだん	means; way
 捧げる	ささげる	to offer up
 上策	じょうさく	the best plan
+停車	ていしゃ	stopping; stop
+出迎える	でむかえる	to meet; to greet
+皆殺し	みなごろし	massacre; killing everyone
 無防備	むぼうび	defenceless
+討ち取る	うちとる	to slay (an enemy)
 好機	こうき	good opportunity
+所有物	しょゆうぶつ	property
+無礼	ぶれい	rudeness
 侮辱	ぶじょく	insult
+愚か者	おろかもの	fool
 捕らえる	とらえる	to capture
 援軍	えんぐん	reinforcements
-卑怯	ひきょう	cowardly; unfair
-謝罪	しゃざい	apology
+お詫び	おわび	apology
+申し上げる	もうしあげる	to say; to tell
 名代	みょうだい	proxy; representative
+外見	がいけん	outward appearance
+文化	ぶんか	culture; civilization
+一種	いっしゅ	species; kind
+幼い	おさない	very young; little
+神話	しんわ	myth
 叡智	えいち	wisdom
+当人	とうにん	the person concerned
+主張	しゅちょう	claim; insistence
+かねてより	かねてより	for some time now
+南端	なんたん	southern tip
+さらに	さらに	furthermore; again
+しかるべき	しかるべき	proper, appropriate
+保護	ほご	protection
+立場	たちば	position, standing
+ふざける	ふざける	to mess around	ふざけんな = don't mess with me
+遠い	とおい	far; distant
 処罰	しょばつ	punishment
 積み荷	つみに	cargo
-農具	のうぐ	farm tools
-親書	しんしょ	personal letter (from a ruler)
+目録	もくろく	inventory; list of granted items
+先日	せんじつ	the other day; a few days ago
+会談	かいだん	conversation; conference
+特産品	とくさんひん	local speciality
 香辛料	こうしんりょう	spices
+親書	しんしょ	personal letter (from a ruler)
+ご覧	ごらん	(please) try to
+親愛	しんあい	deep affection
+貴殿	きでん	you (formal, in letters)
+運ぶ	はこぶ	to carry; to transport
+円滑	えんかつ	smooth
+交流	こうりゅう	exchange; interchange
 交易	こうえき	trade
+譲る	ゆずる	to give way; to hand over
+楽しみ	たのしみ	enjoyment; pleasure
+追伸	ついしん	postscript
+今回	こんかい	this time; now
+品々	しなじな	various articles
 証し	あかし	proof; token	友好の証し = token of friendship
+牛	うし	cattle; cow
 厩舎	きゅうしゃ	stable
+返礼品	へんれいひん	gift in return
+適当	てきとう	suitable
+一族	いちぞく	family; relatives
 我を忘れる	われをわすれる	to forget oneself
-種まき	たねまき	sowing
+恥ずかしい	はずかしい	embarrassing; embarrassed
+草刈り	くさかり	mowing grass
+取っ手	とって	handle; grip
 草木灰	そうもくばい	plant ash
+土作り	つちづくり	keeping soil in good condition
 ため池	ためいけ	reservoir pond
-隠しごと	かくしごと	secret
+小川	おがわ	stream; brook
+細い	ほそい	thin; slender
+穴掘り	あなほり	excavation; digging
+ご飯	ごはん	cooked rice
+平気	へいき	unbothered; fine
+悲しむ	かなしむ	to be sad; to mourn for
 脈絡	みゃくらく	logical connection
+尋ねる	たずねる	to ask; to enquire
+返答	へんとう	reply
+次第	しだい	depending on
+出来事	できごと	incident; affair
+思い出す	おもいだす	to recall; to remember
 芽が出る	めがでる	to sprout
 もってこい	もってこい	just right for
+成長	せいちょう	growth; development
+通常	つうじょう	usual; ordinary
+翌日	よくじつ	next day
+成否	せいひ	success or failure
+確かめる	たしかめる	to ascertain; to check
+完成	かんせい	complete; completion
+組み上げる	くみあげる	to compose; to put together
+加工	かこう	processing
+指示	しじ	indication; denotation
+持ち帰る	もちかえる	to bring back; to carry home
+大量	たいりょう	large quantity; massive
 たくらむ	たくらむ	to scheme
+贈り物	おくりもの	present; gift
 預かり物	あずかりもの	something held in trust
+扱い	あつかい	treatment; service
+活用	かつよう	practical use; application
+受け取る	うけとる	to receive; to get
+寂しい	さびしい	lonely; lonesome
+見送り	みおくり	seeing someone off
+減る	へる	to decrease; to diminish
+直す	なおす	to fix; to repair
+休む	やすむ	to rest; to take a break
+人生	じんせい	(human) life
+たくさん	たくさん	a lot; lots
+懸命	けんめい	earnest	一生懸命 = with all one's might
+週間	しゅうかん	week
+願い	ねがい	desire; wish

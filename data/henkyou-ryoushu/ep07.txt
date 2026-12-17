@@ -1,51 +1,247 @@
 @episode 7
-素手	すで	bare hands
-立ち向かう	たちむかう	to face; to confront
-落ち度	おちど	fault; error
+# Words that come up more than once in this episode
+追う	おう	to chase; to run after
+むちゃ	むちゃ	reckless
+歓迎	かんげい	welcome
+美人	びじん	beautiful woman
 引率	いんそつ	leading a group
 氏族	しぞく	clan
+驚く	おどろく	to be surprised; to be astonished
+手伝い	てつだい	helper; assistant
+納得	なっとく	consent; assent
+ぜひ	ぜひ	certainly; without fail
+討ち取る	うちとる	to slay (an enemy)
+討つ	うつ	to strike down
+隠し持つ	かくしもつ	to carry (something) under cover; to carry concealed
+財産	ざいさん	property; fortune
+虐殺	ぎゃくさつ	massacre
+命令	めいれい	order; command
+本物	ほんもの	genuine article; real thing
+討伐	とうばつ	subjugation
+国民	こくみん	people; nation
+王命	おうめい	royal command
+略奪	りゃくだつ	looting
+正しい	ただしい	right; correct
+駆け付ける	かけつける	to rush to
+平民	へいみん	commoner
+裁判	さいばん	trial
+少年	しょうねん	boy; juvenile
+追放	ついほう	banishment
+命	めい	command
+逆賊	ぎゃくぞく	traitor; rebel
+書く	かく	to write; to compose
+# Words that come up once
+素手	すで	bare hands
+立ち向かう	たちむかう	to face; to confront
+出かける	でかける	to go out; to leave
+落ち度	おちど	fault; error
+間に合う	まにあう	to be in time
+途中	とちゅう	on the way; en route
+大蛇	だいじゃ	giant snake
+見つかる	みつかる	to be found; to be discovered
+目線	めせん	(one's) gaze; direction in which one is looking
+同行	どうこう	travelling together
+黒毛	くろげ	black hair
 勇敢	ゆうかん	brave
+力自慢	ちからじまん	proud of one’s strength
+硬い	かたい	hard; solid
+気軽	きがる	carefree; buoyant
+茶色	ちゃいろ	light brown; tawny
 堅物	かたぶつ	strait-laced person
+白黒	しろくろ	black and white; monochrome
 好奇心旺盛	こうきしんおうせい	full of curiosity
+薄い	うすい	thin
+普段	ふだん	usual; normal
+夜間	やかん	night; nighttime
+警備	けいび	guard duty
 有事	ゆうじ	an emergency
+実戦	じっせん	real combat
+戦闘訓練	せんとうくんれん	combat training
+簡単	かんたん	simple; easy
+小さい	ちいさい	small; little
+本人	ほんにん	the person in question; the person themselves
+やる気	やるき	motivation
+滞在	たいざい	stay
+見張る	みはる	to stand watch; to stand guard
+紹介	しょうかい	introduction; presentation
+見張り	みはり	lookout
+兵隊	へいたい	soldier; sailor
+案内	あんない	guidance; leading
+受けとめる	うけとめる	to catch; to stop the blow
+無駄	むだ	waste; pointless
+最近	さいきん	recently; lately
+はかどる	はかどる	to make good progress
+一斉	いっせい	simultaneous; all at once
 連携	れんけい	coordination
+反応	はんのう	reaction; response
+敵将	てきしょう	enemy commander
+手柄	てがら	achievement; feat
 猛者	もさ	tough veteran
+敵国	てきこく	enemy nation
+苦しめる	くるしめる	to torment; to pain
 匹敵	ひってき	being a match for
+能力	のうりょく	ability; faculty
+比較	ひかく	comparison
+軍用犬	ぐんようけん	war dog
+働き	はたらき	work; labor
+道具	どうぐ	tool; implement
+工夫	くふう	devising; contriving
+日常	にちじょう	everyday; daily
+任務	にんむ	duty; function
+あたる	あたる	to hit; to be right
+手伝う	てつだう	to help; to assist
+足をくじく	あしをくじく	to sprain an ankle
+必死	ひっし	desperate
 手当て	てあて	treatment (of an injury)
+注意	ちゅうい	caution; being careful
+王墓	おうぼ	royal tomb
 財宝	ざいほう	treasure
+懐	ふところ	one’s pocket
 軍資金	ぐんしきん	war funds
-禁足地	きんそくち	forbidden ground
-お咎め	おとがめ	reprimand; blame
+決まる	きまる	to be decided; to be settled
+立ち入る	たちいる	to enter; to trespass
+国宝	こくほう	national treasure
+持ち出す	もちだす	to take out; to carry out
 免れる	まぬがれる	to escape (punishment)
+禁足地	きんそくち	forbidden ground
+咎める	とがめる	to blame; to reproach
 国賊	こくぞく	traitor to the nation
+お咎め	おとがめ	reprimand; blame
+虚言	きょげん	falsehood
 愚弄	ぐろう	mockery
+焼く	やく	to burn; to roast
 建国王	けんこくおう	founding king
 焼き尽くす	やきつくす	to burn to nothing
+元手	もとで	capital; funds
+編成	へんせい	forming (an army)
+邪魔	じゃま	hindrance; in the way
+姉	あね	older sister; elder sister
 手中に収める	しゅちゅうにおさめる	to take into one's hands
 秘策	ひさく	secret plan
-虐殺	ぎゃくさつ	massacre
+無垢	むく	innocent
 功績	こうせき	achievements
+偽り	いつわり	a lie
 でっち上げ	でっちあげ	fabrication
+正義	せいぎ	justice; right
 復讐	ふくしゅう	revenge
+親父	おやじ	one's father; old man
+見返す	みかえす	to prove oneself to those who looked down
+下がる	さがる	to step back; to go down
+引き続く	ひきつづく	to continue; to occur in succession
 潜入	せんにゅう	infiltration
-討伐	とうばつ	subjugation
+情報	じょうほう	information; news
+収集	しゅうしゅう	collecting; accumulating
+待機	たいき	standing by
+仰せのままに	おおせのままに	as you command
+盗み出す	ぬすみだす	to steal
+軍隊	ぐんたい	armed forces; military
+属する	ぞくする	to belong to; to come under
 鉢合わせ	はちあわせ	running into someone
+手出し無用	てだしむよう	do not interfere
+関わる	かかわる	to be involved with
+さまざま	さまざま	various; varied
+有名	ゆうめい	famous
 ふたつ名	ふたつな	nickname; epithet
+由来	ゆらい	origin
 お人よし	おひとよし	soft-hearted person
 本性	ほんしょう	true nature
-略奪	りゃくだつ	looting
+表す	あらわす	to represent; to signify
+戦時	せんじ	wartime
+皆殺し	みなごろし	massacre; killing everyone
+発する	はっする	to let out; to utter
+率いる	ひきいる	to lead (troops)
+一切	いっさい	(not) at all; everything
+無視	むし	disregarding; ignoring
+実際	じっさい	reality; actuality
+平然と	へいぜんと	calmly, without a qualm
+子弟	してい	sons (of a family)
+集める	あつめる	to collect; to assemble
+部隊	ぶたい	force; unit
+息子	むすこ	son
 箔を付ける	はくをつける	to add prestige to one's name
-平民	へいみん	commoner
+行為	こうい	act; deed
+ふざける	ふざける	to mess around	ふざけんな = don't mess with me
+参加	さんか	participation; joining
+偶然	ぐうぜん	coincidence; chance
+見かける	みかける	to (happen to) see; to notice
+名誉	めいよ	honour
+王宮	おうきゅう	royal palace
+絶賛	ぜっさん	high praise
+騎士団長	きしだんちょう	commander of the knights
 擁護	ようご	defence; backing
+戦力	せんりょく	fighting strength
+意に沿わぬ	いにそわぬ	not to one’s liking
+沿う	そう	to run along; to run beside
 牙をむく	きばをむく	to bare one's fangs
 甘やかす	あまやかす	to spoil
+わがまま	わがまま	selfish, wilful
+放題	ほうだい	(doing) as one pleases; to one's heart's content
+出陣	しゅつじん	going into battle
+敵軍	てきぐん	enemy army
+囲む	かこむ	to surround; to encircle
+乱暴	らんぼう	violence; assault
+無謀	むぼう	reckless
+揚げ句	あげく	after; at the end of
+明かす	あかす	to pass; to spend
+しごく	しごく	to drill hard
+努力	どりょく	effort; exertion
 怠る	おこたる	to neglect
+誠実	せいじつ	sincere
+差別	さべつ	discrimination
+国防	こくぼう	national defence
 失策	しっさく	blunder
 帳消し	ちょうけし	cancelling out
+親友	しんゆう	close friend; bosom (old, intimate) friend
+人手	ひとで	starfish; sea star
+状態	じょうたい	state; condition
+放り出す	ほうりだす	to throw out
+相応	そうおう	fitting, suitable
+人材	じんざい	capable person; talented person
+金品	きんぴん	money and valuables
+腐る	くさる	to rot; to go bad
+立つ	たつ	to stand
+結局	けっきょく	after all; in the end
+滅びる	ほろびる	to go to ruin; to go under
+接触	せっしょく	touch; contact
 身柄	みがら	a person's custody
+持ち帰る	もちかえる	to bring back; to carry home
+万一	まんいち	(unlikely event of) emergency; the worst
+接近	せっきん	approach
+遠路はるばる	えんろはるばる	all the way from afar
+飢える	うえる	to starve; to be famished
+笑い話	わらいばなし	funny story; funny anecdote
 単刀直入	たんとうちょくにゅう	straight to the point
-逆賊	ぎゃくぞく	traitor; rebel
+向き	むき	direction; orientation
 没収	ぼっしゅう	confiscation
-王命	おうめい	royal command
+活用	かつよう	practical use; application
+道中	どうちゅう	journey; trip
+脱走	だっそう	desertion
+減る	へる	to decrease; to diminish
+根拠	こんきょ	grounds, evidence
+反逆者	はんぎゃくしゃ	traitor, rebel
+命じる	めいじる	to order; to command
+要請	ようせい	appeal; call for something
+応ずる	おうずる	to answer; to respond
+兵力	へいりょく	military force; force of arms
+たまる	たまる	to pile up; to accumulate
+急ぐ	いそぐ	to hurry; to rush
+火急	かきゅう	urgent
+文言	もんごん	wording
+紛れもなく	まぎれもなく	unmistakably
+法的	ほうてき	legal
 足止め	あしどめ	holding someone up
+権力	けんりょく	power; authority
+巻き込む	まきこむ	to drag into
+重々承知	じゅうじゅうしょうち	fully aware
+時期	じき	time; season
+慎重	しんちょう	cautious
+行動	こうどう	action; conduct
+友人	ゆうじん	friend
 穀倉地帯	こくそうちたい	grain belt
+広大	こうだい	vast; extensive
+恩恵	おんけい	benefit
+ついえる	ついえる	to come to nothing (潰える)
+諜報	ちょうほう	intelligence work; spying
+中身	なかみ	contents; interior
+のぞき見	のぞきみ	peeking; peeping
+手紙	てがみ	letter; missive

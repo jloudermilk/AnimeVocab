@@ -1,51 +1,191 @@
 @episode 2
-人使いが荒い	ひとづかいがあらい	to work people hard
-討ち取る	うちとる	to slay (an enemy)
-運搬	うんぱん	transport; hauling
-手に余る	てにあまる	to be more than one can handle
-資材	しざい	building materials
-倉庫	そうこ	storehouse
+# Words that come up more than once in this episode
+旦那	だんな	master; husband; sir
+井戸	いど	well
+厠	かわや	toilet	old word
+ありがたい	ありがたい	grateful; thankful
 結納	ゆいのう	betrothal gift
-縁を結ぶ	えんをむすぶ	to form a bond or tie
-独り身	ひとりみ	single; unmarried
-群がる	むらがる	to swarm around
 婚約	こんやく	engagement
-落としどころ	おとしどころ	point of compromise
-失脚する	しっきゃくする	to fall from power
-阿呆	あほう	fool
-解禁	かいきん	lifting of a ban	結婚解禁の歳 = marriageable age
-大物	おおもの	big catch; big shot
-覚悟を決める	かくごをきめる	to make up one's mind; to steel oneself
-基盤	きばん	foundation; basis
-野宿	のじゅく	sleeping outdoors
-生命感知魔法	せいめいかんちまほう	life-detection magic
-身軽	みがる	nimble
-鼻が曲がる	はながまがる	to stink unbearably
+照れる	てれる	to be shy; to be bashful
+組み立てる	くみたてる	to assemble; to set up
+オーガ	オーガ	ogre
 妊娠	にんしん	pregnancy
-精神的負担	せいしんてきふたん	mental strain
-敏感	びんかん	sensitive
-追い詰める	おいつめる	to drive into a corner
-出産	しゅっさん	giving birth
-下品	げひん	vulgar
+賢い	かしこい	wise; clever
+恐怖	きょうふ	fear; dread
 方角	ほうがく	direction
-心当たり	こころあたり	an idea of who or what it could be
-留守	るす	being away from home
-厄介	やっかい	troublesome
-出世	しゅっせ	rising in the world
-戦友	せんゆう	comrade in arms
+案内	あんない	guidance; leading
+用事	ようじ	errand; business
 屋敷	やしき	mansion
+練習	れんしゅう	practice; training
+正解	せいかい	the right call; correct
 使用人	しようにん	servant
-身分をわきまえる	みぶんをわきまえる	to know one's place
-控える	ひかえる	to hold back; to wait in attendance
-支度金	したくきん	money to set oneself up
-戦乱	せんらん	war and turmoil
 派兵	はへい	sending troops
 婚姻	こんいん	marriage (formal)
+追い返す	おいかえす	to drive away; to turn away
+クビになる	クビになる	to get fired
+# Words that come up once
+遅い	おそい	slow; time-consuming
+人使いが荒い	ひとづかいがあらい	to work people hard
+討ち取る	うちとる	to slay (an enemy)
+巨大	きょだい	huge; gigantic
+亀	かめ	turtle; tortoise
+運搬	うんぱん	transport; hauling
+夜が明ける	よがあける	for day to break
+困難	こんなん	difficulty; hardship
+ようやく	ようやく	finally; at last
+たどり着く	たどりつく	to arrive at; to finally reach
+やく	やく	to be jealous (妬く)
+すっかり	すっかり	all; completely
+朝方	あさがた	early morning; early hours
+盛り上がる	もりあがる	to get lively; to swell
+交換	こうかん	exchange; interchange
+埋める	うめる	to bury
+手に余る	てにあまる	to be more than one can handle
+大半	たいはん	majority; more than half
+作業	さぎょう	work; operation
+資材	しざい	building materials
+倉庫	そうこ	storehouse
+縁を結ぶ	えんをむすぶ	to form a bond or tie
+大喜び	おおよろこび	great joy
+隣人	りんじん	neighbour
+恐ろしい	おそろしい	terrible; dreadful
+独り身	ひとりみ	single; unmarried
+群がる	むらがる	to swarm around
+先ほど	さきほど	a short while ago; a moment ago
+習慣	しゅうかん	habit
+自由	じゆう	freedom; liberty
+落としどころ	おとしどころ	point of compromise
+失脚する	しっきゃくする	to fall from power
+深まる	ふかまる	to deepen; to heighten
+応援	おうえん	support; cheering on
+阿呆	あほう	fool
+最近	さいきん	recently; lately
+病死	びょうし	death from disease; death from illness
+解禁	かいきん	lifting of a ban	結婚解禁の歳 = marriageable age
+大物	おおもの	big catch; big shot
+捕まえる	つかまえる	to catch; to capture
+まるで	まるで	just like; completely
+親子	おやこ	parent and child
+状態	じょうたい	state; condition
+覚悟を決める	かくごをきめる	to make up one's mind; to steel oneself
+まとまる	まとまる	to find resolution; to be settled
+朝食	ちょうしょく	breakfast
+納得	なっとく	consent; assent
+完成	かんせい	complete; completion
+基盤	きばん	foundation; basis
+整う	ととのう	to be ready; to be prepared
+まあまあ	まあまあ	so-so; passable
+野宿	のじゅく	sleeping outdoors
+昼食	ちゅうしょく	lunch; midday meal
+反応	はんのう	reaction; response
+生命感知魔法	せいめいかんちまほう	life-detection magic
+仕かける	しかける	to set (a trap, a spell); to start
+引っかかる	ひっかかる	to be caught in; to be stuck in
+せっかく	せっかく	specially; having gone to the trouble
+壊す	こわす	to break; to destroy
+小さい	ちいさい	small; little
+覚ます	さます	to wake	目を覚ます
+寂しい	さびしい	lonely; lonesome
+慣れる	なれる	to get used to; to grow accustomed to
+気配	けはい	presence; sign of someone
+駆る	かる	to drive; to spur on	不安に駆られる = to be seized by anxiety
+鼻が曲がる	はながまがる	to stink unbearably
+身軽	みがる	nimble
+真っすぐ	まっすぐ	straight; direct
+攻める	せめる	to attack; to assault
+洗う	あらう	to wash; to cleanse
+取れる	とれる	to come off; to be removed
+夕方	ゆうがた	evening; dusk
+落ちる	おちる	to fall down; to drop
+昨日	きのう	yesterday
+完全	かんぜん	perfect; complete
+安全	あんぜん	safety; security
+進む	すすむ	to advance; to go forward
+敏感	びんかん	sensitive
+精神的負担	せいしんてきふたん	mental strain
+特に	とくに	particularly; especially
+強まる	つよまる	to get strong; to gain strength
+追い詰める	おいつめる	to drive into a corner
+出産	しゅっさん	giving birth
+迎える	むかえる	to welcome; to go to meet
+汚れる	よごれる	to get dirty; to become dirty
+もめる	もめる	to quarrel, have trouble
+程度	ていど	degree; amount
+下品	げひん	vulgar
+絆を紡ぐ	きずなをつむぐ	to build a bond little by little
+緑	みどり	green
+心当たり	こころあたり	an idea of who or what it could be
+隠れる	かくれる	to hide; to be hidden
+手ごわい	てごわい	difficult; tough
+留守	るす	being away from home
+騎兵	きへい	cavalry
+歩兵	ほへい	foot soldiers
+厄介	やっかい	troublesome
+潰す	つぶす	to smash; to crush
+出世	しゅっせ	rising in the world
+戦友	せんゆう	comrade in arms
+命ずる	めいずる	to order; to command
+半月	はんつき	half-moon
+長旅	ながたび	long trip
+説明	せつめい	explanation; exposition
+組み立て	くみたて	construction; framework
+傷つける	きずつける	to wound; to injure
+改める	あらためる	to inspect, check
+光栄	こうえい	an honour
+申す	もうす	to say; to be called (humble)
+わざわざ	わざわざ	expressly; especially
+建設	けんせつ	construction; establishment
+身分をわきまえる	みぶんをわきまえる	to know one's place
+見栄え	みばえ	appearance, how good it looks
+大工	だいく	carpenter
+職人	しょくにん	craftsman
+支度金	したくきん	money to set oneself up
+多額	たがく	large; huge
+銅貨	どうか	copper coin
+放り出す	ほうりだす	to throw out
+気運が高まる	きうんがたかまる	for momentum to build
+戦乱	せんらん	war and turmoil
+助力	じょりょく	assistance
+願い	ねがい	desire; wish
+後ろ	うしろ	back; behind
+控える	ひかえる	to hold back; to wait in attendance
+冗談	じょうだん	jest; joke
+参加	さんか	participation; joining
+考え直す	かんがえなおす	to reconsider; to rethink
+平民	へいみん	commoner
+度重なる	たびかさなる	to repeat; to be frequent
 無礼	ぶれい	rudeness
 殺気	さっき	murderous intent
 脅し	おどし	threat
+幼稚	ようち	childish
+束になる	たばになる	to band together
 敵う	かなう	to be a match for
 挑む	いどむ	to challenge
+勢い	いきおい	force; vigor
+敷物	しきもの	carpet; rug
 思い知らせる	おもいしらせる	to teach someone a lesson
+思い知る	おもいしる	to realize; to realise
+残り	のこり	remnant; residue
+直す	なおす	to fix; to repair
+来訪者	らいほうしゃ	visitor
 右往左往	うおうさおう	wandering this way and that
+旅人	たびびと	traveller; traveler
+迷い込む	まよいこむ	to wander in
+悲しむ	かなしむ	to be sad; to mourn for
+伺う	うかがう	to visit (humble)
+迷う	まよう	to lose one's way; to get lost
+取り上げる	とりあげる	to pick up
+最前線	さいぜんせん	the front line
+間違い	まちがい	mistake; error
+ちょうど	ちょうど	exactly; precisely
+雇う	やとう	to hire
 背中を預ける	せなかをあずける	to trust someone with your back
+出身	しゅっしん	origin; where one is from
+差別	さべつ	discrimination
+頼り	たより	reliance; something to go on
+心強い	こころづよい	reassuring
+意見	いけん	opinion; view
+求める	もとめる	to seek; to ask for
+女性	じょせい	woman; female
+羊	ひつじ	sheep
+生き物	いきもの	living thing; living creature

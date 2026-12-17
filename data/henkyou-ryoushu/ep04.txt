@@ -1,51 +1,249 @@
 @episode 4
+# Words that come up more than once in this episode
+大勢	おおぜい	crowd of people; great number of people
 憧れ	あこがれ	admiration; longing
-呼び捨て	よびすて	calling someone by name without a title
+近い	ちかい	near; close
+産む	うむ	to give birth; to bear
 同志	どうし	comrade; kindred spirit
 半亜人	はんあじん	half demi-human
 稀	まれ	rare
-献身的	けんしんてき	devoted
+ゆえ	ゆえ	reason; because of
 欠かせない	かかせない	indispensable
+宣言	せんげん	declaration
+ふと	ふと	suddenly; by chance
+母君	ははぎみ	mother (honorific)
+理想	りそう	ideal; ideals
+進む	すすむ	to advance; to go forward
+互い	たがい	each other
+領内	りょうない	(within a) territory; domains
+先ほど	さきほど	a short while ago; a moment ago
+確認	かくにん	confirmation; verification
+物語	ものがたり	tale; story
+募集	ぼしゅう	recruitment; invitation
+評判	ひょうばん	reputation
+生産	せいさん	production; manufacture
+わがまま	わがまま	selfish, wilful
+方角	ほうがく	direction
+まとも	まとも	decent; proper
+留守	るす	being away from home
+終わり	おわり	the end
+射る	いる	to shoot (an arrow)
+一気	いっき	in one go	一気に
+ぶっ殺す	ぶっころす	to kill (crude)
+一瞬	いっしゅん	instant; moment
+化け物	ばけもの	monster
+かすめる	かすめる	to graze; to skim past
+処分	しょぶん	punishment, disposal
+馬車	ばしゃ	horse-drawn carriage
+言葉を交わす	ことばをかわす	to exchange words
+# Words that come up once
+近付ける	ちかづける	to bring near; to bring close
+相当	そうとう	considerable; quite
+周囲	しゅうい	surroundings; environs
+ひと目	ひとめ	one look; a glance
+尊敬	そんけい	respect
+態度	たいど	attitude; manner
+呼び捨て	よびすて	calling someone by name without a title
+かくれんぼ	かくれんぼ	hide-and-seek
+上手	うわて	the better one; having the upper hand	read うわて here, not じょうず
+婚約	こんやく	engagement
+生まれつき	うまれつき	from birth
+全般	ぜんぱん	(the) whole
+変化	へんか	change; variation
+負担が掛かる	ふたんがかかる	to put a strain on
+強み	つよみ	forte; strong point
+不安定	ふあんてい	unstable
+献身的	けんしんてき	devoted
+興奮	こうふん	excitement; stimulation
 先代	せんだい	the previous head; predecessor
+妻子	さいし	wife and children
+長男	ちょうなん	eldest son; first-born son
+父親	ちちおや	father
+そっくり	そっくり	just like; spitting image
 醜悪	しゅうあく	ugly; vile
+性格	せいかく	character; personality
 疎んじる	うとんじる	to shun; to keep at a distance
 聡明	そうめい	bright; intelligent
+男子	だんし	youth; young man
+大層	たいそう	very; extremely
+立場	たちば	position, standing
 権力	けんりょく	power; authority
+普通	ふつう	normal; ordinary
+扱う	あつかう	to treat; to handle
+以来	いらい	since; henceforth
+ひそかに	ひそかに	in secret
+交流	こうりゅう	exchange; interchange
+深める	ふかめる	to deepen; to heighten
+推進派	すいしんは	faction in favour of something
+悟る	さとる	to realise
 秘密裏	ひみつり	in secrecy
 保護	ほご	protection
+活動	かつどう	activity; action
 垣根	かきね	fence; barrier between groups	種族の垣根なく = regardless of race
+世の中	よのなか	society; the world
+望み	のぞみ	wish; desire
 心酔	しんすい	adoration; devotion to an ideal
+次男	じなん	second son
+意図的	いとてき	deliberate
+流す	ながす	to drain; to pour
+真実	しんじつ	truth; reality
+愛し合う	あいしあう	to love one another; to be affectionate towards each other
 欺く	あざむく	to deceive
+容易	ようい	easy; simple
 激怒	げきど	fury
 皆殺し	みなごろし	massacre; killing everyone
 兵を挙げる	へいをあげる	to raise an army
-横暴	おうぼう	tyrannical
-改心	かいしん	mending one's ways
+苦戦	くせん	hard fight
+一派	いっぱ	school; sect
+討ち取る	うちとる	to slay (an enemy)
+先走る	さきばしる	to jump ahead of oneself
+憧れる	あこがれる	to long for; to yearn after
+なぎ払う	なぎはらう	to mow down
 武勇伝	ぶゆうでん	tale of heroic deeds
+横暴	おうぼう	tyrannical
+戦意高揚	せんいこうよう	boosting fighting spirit
+鉄拳	てっけん	iron fist
+改心	かいしん	mending one's ways
+演劇	えんげき	drama; theatre
 横やりが入る	よこやりがはいる	for someone to interfere
+上演	じょうえん	staging (a play)
+公演	こうえん	public performance
+中止	ちゅうし	suspension; stoppage
+口づて	くちづて	word of mouth
+広まる	ひろまる	to spread; to be propagated
 初耳	はつみみ	news to me
 うのみにする	うのみにする	to swallow whole; to believe uncritically
-評判	ひょうばん	reputation
+帰還兵	きかんへい	returned soldier
+部分	ぶぶん	portion; section
+創作	そうさく	creation; production
+人物	じんぶつ	person; character
+確信	かくしん	conviction
+改めて	あらためて	once again; formally
+助け合う	たすけあう	to help each other; to cooperate
+笑顔	えがお	smiling face; smile
+世界	せかい	the world; society
 賛同	さんどう	approval; endorsement
+既に	すでに	already; too late
+平和	へいわ	peace; harmony
 友好を結ぶ	ゆうこうをむすぶ	to form friendly relations
+光景	こうけい	scene; spectacle
+広がる	ひろがる	to spread; to extend
+ぜひ	ぜひ	certainly; without fail
 胸を張る	むねをはる	to hold one's head high
+堂々	どうどう	magnificent; grand
+現状	げんじょう	present condition; existing state
 把握	はあく	grasp; understanding
+先日	せんじつ	the other day; a few days ago
+宣伝	せんでん	publicity
+依頼	いらい	request; commission
+告知	こくち	announcement
+食べ物	たべもの	food
 備蓄	びちく	stockpile
+なおさら	なおさら	still more; even more
+訪れ	おとずれ	visit; call
+遠い	とおい	far; distant
+有益	ゆうえき	beneficial; profitable
 助言	じょげん	advice
+感謝	かんしゃ	thanks; gratitude
+限り	かぎり	limit; limits
+うそつき	うそつき	liar; fibber
+暴れ回る	あばれまわる	to rampage; to run riot
+ひと言	ひとこと	single word; a few words
+蹴る	ける	to kick
+揚げ句	あげく	after; at the end of
 夜更かし	よふかし	staying up late
+破る	やぶる	to tear; to rip
+謝る	あやまる	to apologize; to apologise
+暴れる	あばれる	to act violently; to rage
+試す	ためす	to attempt; to test
+方向	ほうこう	direction; orientation
+育つ	そだつ	to be raised; to be brought up
+続く	つづく	to continue; to last
+指摘	してき	pointing out; identification
+散々	さんざん	thoroughly; badly
+作業	さぎょう	work; operation
+慣れる	なれる	to get used to; to grow accustomed to
 侵入者	しんにゅうしゃ	intruder
+けっこう	けっこう	quite; fairly
+類い	たぐい	kind; sort
+迷惑	めいわく	trouble; bother
+遅い	おそい	slow; time-consuming
+今夜	こんや	this evening; tonight
+新月	しんげつ	new moon
+大枚をはたく	たいまいをはたく	to shell out a large sum
+頼り	たより	reliance; something to go on
+生える	はえる	to grow; to spring up
+雇う	やとう	to hire
+動かす	うごかす	to move; to shift
+わざわざ	わざわざ	expressly; especially
+昼間	ひるま	daytime; during the day
 奇襲	きしゅう	surprise attack
 尾ひれが付く	おひれがつく	to get exaggerated in the telling
+噂話	うわさばなし	gossip
+頭数	あたまかず	head count
+口答え	くちごたえ	talking back
+追加	ついか	addition; supplement
 成功報酬	せいこうほうしゅう	payment on success
+銀貨	ぎんか	silver coin
+気合い	きあい	(fighting) spirit; motivation
+久々	ひさびさ	(in a) long time; long time
+デカい	デカい	huge; big
+繰り出す	くりだす	to draw; to let out
+たいまつ	たいまつ	torch
+赤い	あかい	red; crimson
+消える	きえる	to go out; to vanish
+手数	てすう	trouble; bother
+狙い	ねらい	aim
+正確	せいかく	accurate; correct
+位置	いち	place; situation
+射つ	うつ	to shoot (an arrow)
+いぶり出す	いぶりだす	to smoke out
 陣形	じんけい	battle formation
-化け物	ばけもの	monster
+今度	こんど	this time; now
+緑	みどり	green
 割に合わない	わりにあわない	to not be worth it
+両手	りょうて	both hands; both arms
+役立つ	やくだつ	to be useful; to be helpful
+役立たず	やくたたず	good-for-nothing
 古傷	ふるきず	old wound
+権利	けんり	right; privilege
+平民	へいみん	commoner
 分際	ぶんざい	one's (lowly) station	平民の分際で = for a mere commoner
 恨みを晴らす	うらみをはらす	to get revenge
+諦める	あきらめる	to give up; to abandon
+頬	ほお	cheek
+行為	こうい	act; deed
+いかに	いかに	how; how much
+愚か	おろか	foolish
+行い	おこない	deed; act
+十分	じゅうぶん	enough
+言い渡す	いいわたす	to announce; to tell
+甘い	あまい	sweet-tasting; sweet
 追放	ついほう	banishment
+被害	ひがい	(suffering) damage; injury
 妥当	だとう	appropriate
+頭に血がのぼる	あたまにちがのぼる	to see red
+幸い	さいわい	happiness; blessedness
 懲りる	こりる	to learn one's lesson
+悔やむ	くやむ	to mourn; to lament
+人数	にんずう	the number of people
+収穫	しゅうかく	harvest; gains
+溶かす	とかす	to dissolve
+道具	どうぐ	tool; implement
+化ける	ばける	to take the form of; to assume the shape of
 裕福	ゆうふく	wealthy
+ついに	ついに	finally; at last
+心が弾む	こころがはずむ	for one’s heart to leap
 あぜんとする	あぜんとする	to be dumbfounded
-言葉を交わす	ことばをかわす	to exchange words
+遠ざかる	とおざかる	to go away; to become more distant
+朝	あさ	morning
+見回る	みまわる	to make one's rounds; to patrol
+のんき	のんき	carefree
+いっそ	いっそ	might as well; rather
+奪う	うばう	to take by force
+極端	きょくたん	extreme; extremity
+間違う	まちがう	to make a mistake; to be incorrect
+判断	はんだん	judgment; judgement
+追いかける	おいかける	to chase; to run after
+進める	すすめる	to move forward; to proceed with
+照らす	てらす	to shine on; to illuminate

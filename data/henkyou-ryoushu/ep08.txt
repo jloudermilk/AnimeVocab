@@ -1,51 +1,233 @@
 @episode 8
+# Words that come up more than once in this episode
 率いる	ひきいる	to lead (troops)
+王命	おうめい	royal command
 王命書	おうめいしょ	written royal order
-寝返る	ねがえる	to switch sides
-やり過ごす	やりすごす	to wait for something to pass
+簡単	かんたん	simple; easy
+逃げ回る	にげまわる	to run around trying to escape; to run from place to place
 戦鐘	せんしょう	war bell
+戦	いくさ	battle; war
+指示	しじ	indication; denotation
 突撃	とつげき	charge	全軍突撃 = all-out charge
-合図	あいず	signal
+止まる	とまる	to stop; to come to a stop
+駆け出す	かけだす	to run off; to break into a run
+作戦	さくせん	tactics; strategy
 落とし穴	おとしあな	pitfall trap
-誘導	ゆうどう	luring; guiding
-分断	ぶんだん	splitting apart
-貫く	つらぬく	to stick to (a principle)
-伝令	でんれい	messenger
-妄言	もうげん	nonsense talk
-恥知らず	はじしらず	shameless
-前金	まえきん	advance payment
-腑抜け	ふぬけ	coward
-士気	しき	morale
-無力化	むりょくか	neutralising
-喊声	かんせい	battle cry
+左翼	さよく	left wing
+右翼	うよく	right wing
+動く	うごく	to move; to stir
+動き	うごき	movement; move
+ティータイム	ティータイム	teatime; tea break
+引き受ける	ひきうける	to take on; to undertake
+撤退	てったい	retreat
+ぶん殴る	ぶんなぐる	to punch hard
 婦人会	ふじんかい	women's association
-吉報	きっぽう	good news
-補佐	ほさ	aide; assisting
-過小評価	かしょうひょうか	underestimation
+反響	はんきょう	repercussions, echo
 戦利品	せんりひん	spoils of war
-戒め	いましめ	warning; lesson
-殺める	あやめる	to kill	literary
-教え子	おしえご	former pupil
-損害	そんがい	losses; damage
-元凶	げんきょう	root cause; ringleader
-取り逃がす	とりにがす	to let get away
-兵法	へいほう	military tactics
+杖	つえ	staff; cane
+回収	かいしゅう	collecting, retrieving
+いっそ	いっそ	might as well; rather
+勝利	しょうり	victory; triumph
 降伏	こうふく	surrender
 捕虜	ほりょ	prisoner of war
-越境	えっきょう	crossing a border
+解放	かいほう	release
 侵略	しんりゃく	invasion
-信憑性	しんぴょうせい	credibility
 和解	わかい	settlement; reconciliation
+育て子	そだてご	child one raised
+機会	きかい	chance; opportunity
+# Words that come up once
+向こう	むこう	opposite side; other side
+たとえ	たとえ	even if
+疑わしい	うたがわしい	doubtful
+手紙	てがみ	letter; missive
+戦力	せんりょく	fighting strength
+情報	じょうほう	information; news
+寝返る	ねがえる	to switch sides
+危険を冒す	きけんをおかす	to run a risk
+タイミング	タイミング	timing
+壊す	こわす	to break; to destroy
+方々	かたがた	people (polite)
+せめて	せめて	at least
+役目	やくめ	duty; role
+建て直し	たてなおし	re-erection; rebuilding
+馬車	ばしゃ	horse-drawn carriage
+やり過ごす	やりすごす	to wait for something to pass
+愛情を注ぐ	あいじょうをそそぐ	to pour love into
+心の支え	こころのささえ	emotional support
+連打	れんだ	rapid repeated strikes
+合図	あいず	signal
+策	さく	plan, stratagem
+仕掛ける	しかける	to start; to begin
+誘導	ゆうどう	luring; guiding
+敵軍	てきぐん	enemy army
+分断	ぶんだん	splitting apart
+奇襲	きしゅう	surprise attack
+排除	はいじょ	removal
+国民	こくみん	people; nation
+貫く	つらぬく	to stick to (a principle)
+重装備兵	じゅうそうびへい	heavily armoured soldier
+従者	じゅうしゃ	attendant
+伝令	でんれい	messenger
+欠かす	かかす	to miss; to fail
+妄言	もうげん	nonsense talk
+逆らう	さからう	to go against; to oppose
+糧食	りょうしょく	provisions
+兵力	へいりょく	military force; force of arms
+十二分	じゅうにぶん	more than enough
+恥知らず	はじしらず	shameless
+請う	こう	to ask for
+礼儀	れいぎ	courtesy
+かしこまる	かしこまる	to be stiff and formal
+おかしい	おかしい	strange; funny
+隊長	たいちょう	captain; commander
+同業者	どうぎょうしゃ	people in the same trade
+腑抜け	ふぬけ	coward
+戦時	せんじ	wartime
+命	めい	command
+業界	ぎょうかい	business world; business circles
+盗賊まがい	とうぞくまがい	little better than bandits
+やり合う	やりあう	to compete with; to argue with
+参加	さんか	participation; joining
+抜ける	ぬける	to come out; to fall out
+依頼	いらい	request; commission
+前金	まえきん	advance payment
+飲む	のむ	to drink; to gulp
+稼ぎ	かせぎ	earnings
+中央	ちゅうおう	centre; center
+士気	しき	morale
+練度	れんど	level of training
+無力化	むりょくか	neutralising
+低い	ひくい	low
+負ける	まける	to lose; to be defeated
+覚める	さめる	to wake; to wake up
+塞く	せく	to dam (up)
+喊声	かんせい	battle cry
+討つ	うつ	to strike down
+対処	たいしょ	dealing with
+吉報	きっぽう	good news
+占い	うらない	fortune-telling
+外れる	はずれる	to be disconnected; to get out of place
+威力絶大	いりょくぜつだい	tremendously powerful
+考案	こうあん	devising
+驚かす	おどろかす	to surprise; to frighten
+体力	たいりょく	stamina; endurance
+破壊	はかい	destruction; disruption
+補佐	ほさ	aide; assisting
+完璧	かんぺき	perfect; complete
+立ち回り	たちまわり	how one moves in a fight
+過小評価	かしょうひょうか	underestimation
+奪う	うばう	to take by force
+目が曇る	めがくもる	to have one’s judgement clouded
+情けない	なさけない	pathetic; shameful
+焼く	やく	to burn; to roast
+追いやる	おいやる	to drive away; to order off
+効果	こうか	effect; effectiveness
+切れる	きれる	to break; to snap
+恐怖	きょうふ	fear; dread
+戒め	いましめ	warning; lesson
+刻み込む	きざみこむ	to engrave
+殺める	あやめる	to kill	literary
+嫌い	きらい	disliked; hated
+望む	のぞむ	to desire
+確保	かくほ	securing; obtaining
+遅刻	ちこく	lateness; tardiness
+メシ屋	めしや	eating house; restaurant that serves simple food
+手の者	てのもの	one's subordinate
+追う	おう	to chase; to run after
+むしろ	むしろ	rather; better
+弟子	でし	disciple
+教え子	おしえご	former pupil
+命令	めいれい	order; command
+袋	ふくろ	bag; sack
+赤み	あかみ	reddish tinge; tinge of red
+帯びる	おびる	to wear; to carry
+料理	りょうり	cooking; cookery
+ほぐす	ほぐす	to loosen (muscles)
+かちどきをあげる	かちどきをあげる	to raise a victory cry
+損害	そんがい	losses; damage
+敵陣	てきじん	enemy camp; enemy line
+多少	たしょう	a little; some
+死者	ししゃ	dead person; (the) deceased
+元凶	げんきょう	root cause; ringleader
+取り逃がす	とりにがす	to let get away
+損ねる	そこねる	to fail to; to harm	投げ損ねる = to botch a throw
+残念	ざんねん	unfortunate; a shame
+兵法	へいほう	military tactics
+達者	たっしゃ	skilled; in good health
+ともかく	ともかく	anyhow; anyway
+領内	りょうない	(within a) territory; domains
+越境	えっきょう	crossing a border
+行為	こうい	act; deed
+定める	さだめる	to decide; to determine
+信憑性	しんぴょうせい	credibility
+揺らぐ	ゆらぐ	to waver
+一刻	いっこく	a minute; moment
+そもそも	そもそも	in the first place; to begin with
 名目	めいもく	pretext; formal reason
 寛大	かんだい	lenient; generous
+措置	そち	measure; step
+感謝	かんしゃ	thanks; gratitude
+お目通り	おめどおり	audience (with a ruler)
+交渉材料	こうしょうざいりょう	bargaining chip
+予定	よてい	plans; arrangement
+追い回す	おいまわす	to chase about; to hang on
+処断	しょだん	passing judgement on
+親思い	おやおもい	love or affection for one's parents
+運搬	うんぱん	transport; hauling
+はかどる	はかどる	to make good progress
 賠償	ばいしょう	compensation
+荷物	にもつ	luggage; baggage
 生返事	なまへんじ	half-hearted reply
+昨夜	さくや	evening
+大一番	おおいちばん	the decisive match
+引きこもる	ひきこもる	to stay shut in
+片付け	かたづけ	tidying up; finishing
+忙しい	いそがしい	busy; occupied
+愛する	あいする	to love
+形跡	けいせき	traces
+試し	ためし	trial	試しに = as a test
+感触	かんしょく	feel; touch
+失敗	しっぱい	failure; mistake
+無能	むのう	incompetence; inefficiency
 逆鱗に触れる	げきりんにふれる	to provoke a superior's wrath
 幽閉	ゆうへい	confinement
+渡る	わたる	to cross; to be handed over
+金品	きんぴん	money and valuables
 明るみになる	あかるみになる	to come to light
+横領	おうりょう	embezzlement
+直接	ちょくせつ	direct; immediate
+免れる	まぬがれる	to escape (punishment)
 総崩れ	そうくずれ	total collapse
+機嫌	きげん	mood
+今回	こんかい	this time; now
+一人勝ち	ひとりがち	being the sole winner
+勝者	しょうしゃ	winner; victor
 謁見	えっけん	audience with royalty
 恩賞	おんしょう	reward for service
+求める	もとめる	to seek; to ask for
+所領	しょりょう	territory
+持ち出す	もちだす	to take out; to carry out
+一手に握る	いってににぎる	to hold sole control of
+落ち度	おちど	fault; error
+西方	せいほう	western direction
+商業	しょうぎょう	commerce; trade
+無税	むぜい	duty-free; tax-free
+軽視	けいし	making light of
 告発	こくはつ	accusation; exposing
+なおさら	なおさら	still more; even more
+申し上げる	もうしあげる	to say; to tell
+ふさわしい	ふさわしい	worthy, suitable
 撤回	てっかい	retraction
+支持者	しじしゃ	supporter
+迫る	せまる	to approach; to draw near
+攻撃	こうげき	attack; assault
+やり手	やりて	shrewd operator
+たける	たける	to excel at (長ける)
+一連	いちれん	series; chain
+出来事	できごと	incident; affair
+出くわす	でくわす	to happen to meet; to come across
 行方不明	ゆくえふめい	missing
+火打ち石	ひうちいし	flint
+悩む	なやむ	to be worried; to be troubled
+頼る	たよる	to rely on; to depend on
+休む	やすむ	to rest; to take a break

@@ -1,51 +1,195 @@
 @episode 3
+# Words that come up more than once in this episode
+期待に応える	きたいにこたえる	to live up to expectations
+気配	けはい	presence; sign of someone
+方角	ほうがく	direction
+棄民	きみん	abandoned people
+扱い	あつかい	treatment; service
+避難所	ひなんじょ	shelter
+我慢	がまん	patience; putting up with
+古い	ふるい	old; aged
+坊や	ぼうや	boy; sonny
+買う	かう	to buy; to purchase
+嫌い	きらい	disliked; hated
+次男	じなん	second son
+大勢	おおぜい	crowd of people; great number of people
+カエル	カエル	frog
+取引	とりひき	deal; trade
+おっかない	おっかない	frightening; scary
+商品	しょうひん	commodity; article of commerce
+里	さと	village, home community
+双子	ふたご	twins
+もたらす	もたらす	to bring; to take
+赤字	あかじ	in the red, a loss
+芋	いも	potato; tuber
+# Words that come up once
+つくづく	つくづく	deeply; keenly
+新しい	あたらしい	new; novel
 槍	やり	spear
 こしらえる	こしらえる	to make; to fashion
-期待に応える	きたいにこたえる	to live up to expectations
+入手	にゅうしゅ	obtaining
+香草焼き	こうそうやき	herb roast
 ご馳走	ごちそう	feast; treat
+どうぞ	どうぞ	please; kindly
 しっくりこない	しっくりこない	to not feel right
+立場	たちば	position, standing
+明確	めいかく	clear, definite
+体毛	たいもう	body hair, wool
+提供	ていきょう	offer; tender
 貢献	こうけん	contribution
+立つ	たつ	to stand
+隊長	たいちょう	captain; commander
+やる気	やるき	motivation
+捉える	とらえる	to catch; to capture
+弱る	よわる	to weaken; to grow weak
 手遅れ	ておくれ	too late
 待機	たいき	standing by
+おかしい	おかしい	strange; funny
+争う	あらそう	to compete; to contest
+先日	せんじつ	the other day; a few days ago
 後継者	こうけいしゃ	successor
 勢力	せいりょく	faction; power
+比べる	くらべる	to compare; to make a comparison
+武力	ぶりょく	armed might; military power
 劣る	おとる	to be inferior
 取り込む	とりこむ	to win over to one's side
-金の亡者	かねのもうじゃ	money-grubber
+渡る	わたる	to cross; to be handed over
 横領	おうりょう	embezzlement
+金の亡者	かねのもうじゃ	money-grubber
+分かれる	わかれる	to branch; to fork
 謀略	ぼうりゃく	scheming; plot
+合戦	かっせん	battle; fight
 余波	よは	aftereffects
-棄民	きみん	abandoned people
+及ぶ	およぶ	to reach; to amount to
+押し寄せる	おしよせる	to surge in
+癒える	いえる	to heal
+飲む	のむ	to drink; to gulp
 困窮	こんきゅう	destitution
 口減らし	くちべらし	cutting the number of mouths to feed
+追い出す	おいだす	to expel; to drive out
+途中	とちゅう	on the way; en route
+通る	とおる	to go by; to go past
 有り様	ありさま	state; condition
+まとめ役	まとめやく	the one who holds a group together
+特技	とくぎ	special skill
 占い	うらない	fortune-telling
+生き残る	いきのこる	to survive
+探る	さぐる	to feel around for; to fumble for
+たどり着く	たどりつく	to arrive at; to finally reach
+一気	いっき	in one go	一気に
+自由	じゆう	freedom; liberty
+生産	せいさん	production; manufacture
+至る	いたる	to reach	〜に至っては = as for
+長寿	ちょうじゅ	long life; longevity
 秘訣	ひけつ	secret (to success)	長寿の秘訣 = secret of long life
+賛成	さんせい	approval; agreement
+判断	はんだん	judgment; judgement
+残念	ざんねん	unfortunate; a shame
 撤退	てったい	retreat
-避難所	ひなんじょ	shelter
+大軍	たいぐん	large army
+敵兵	てきへい	enemy
+泣き声	なきごえ	cry; crying voice
 案の定	あんのじょう	just as expected
+いかに	いかに	how; how much
+支援	しえん	support
+最良	さいりょう	the best; ideal
+戦法	せんぽう	tactics
 確信	かくしん	conviction
+格好	かっこう	appearance; look
+壊れる	こわれる	to be broken; to break
+手伝う	てつだう	to help; to assist
 集会所	しゅうかいじょ	meeting hall
+仕事場	しごとば	place where one works; construction site
+たまる	たまる	to pile up; to accumulate
+糸を紡ぐ	いとをつむぐ	to spin thread
+布	ぬの	cloth
+浮かぶ	うかぶ	to float; to be suspended
 却下	きゃっか	rejected
+決まり	きまり	rule	決まりだな = that settles it
+解散	かいさん	breaking up; dispersing
+提案	ていあん	proposal; proposition
+昼間	ひるま	daytime; during the day
+続き	つづき	continuation; rest
+制度	せいど	system; institution
+受ける	うける	to receive; to get
+領内	りょうない	(within a) territory; domains
+禁止	きんし	prohibition; inhibition
 本音	ほんね	true feelings
+引き出す	ひきだす	to pull out; to take out
 乗り気	のりき	keen; enthusiastic
 仕向ける	しむける	to steer someone into doing
 むごい	むごい	cruel
-はべらせる	はべらせる	to keep (people) in attendance around oneself
+長男	ちょうなん	eldest son; first-born son
+趣味	しゅみ	hobby; pastime
+仕掛ける	しかける	to start; to begin
+定期	ていき	fixed period; fixed term
 言づて	ことづて	message passed on
-取引	とりひき	deal; trade
-双子	ふたご	twins
+小物	こもの	accessories; small articles
+無礼	ぶれい	rudeness
+確認	かくにん	confirmation; verification
+買い取る	かいとる	to buy; to purchase
+荷下ろし	におろし	unloading
+ついで	ついで	while one is at it
+売れる	うれる	to sell
+輝き	かがやき	brightness; brilliance
 災い	わざわい	calamity
 忌み嫌う	いみきらう	to abhor
 処刑	しょけい	execution
+無理がたたる	むりがたたる	for overexertion to take its toll
+知り合う	しりあう	to get to know each other; to make acquaintance
+悟る	さとる	to realise
 託す	たくす	to entrust
 儲け	もうけ	profit
+慈善	じぜん	charity
+活動	かつどう	activity; action
+積む	つむ	to pile up; to stack
+預かる	あずかる	to look after; to take care of
+尽きる	つきる	to be used up; to be run out
 悪気	わるぎ	ill intent
 引き取る	ひきとる	to take in
 養う	やしなう	to support; to feed
+費用	ひよう	cost; expense
+痩せる	やせる	to become thin; to lose weight
+ご飯	ごはん	cooked rice
+遊び	あそび	playing
+食べ物	たべもの	food
 名付け親	なづけおや	the person who names a child
+名付ける	なづける	to name; to call
+姉	あね	older sister; elder sister
+水浴び	みずあび	bathing (swimming) in cold water
+服	ふく	clothes
+着替える	きがえる	to change one's clothes
+愛する	あいする	to love
+驚く	おどろく	to be surprised; to be astonished
+上手	うわて	the better one; having the upper hand	read うわて here, not じょうず
+親代わり	おやがわり	stand-in parent
+片付く	かたづく	to be put in order; to be put to rights
+さっぱり	さっぱり	not at all; refreshed
+開く	ひらく	to open
+十分	じゅうぶん	enough
 福音	ふくいん	good tidings; blessing
 思い入れ	おもいいれ	deep attachment
+秘める	ひめる	to hold within
 慰める	なぐさめる	to comfort
+あやす	あやす	to soothe (a child)
+得意	とくい	good at; one's forte
 言い伝え	いいつたえ	legend; oral tradition
+伝わる	つたわる	to be handed down; to be introduced
+過去	かこ	the past; bygone days
+交流	こうりゅう	exchange; interchange
+忙しい	いそがしい	busy; occupied
+騒がしい	さわがしい	noisy; boisterous
+食べかけ	たべかけ	half-eaten
+出向く	でむく	to go out to meet
+つらい	つらい	painful; bitter
+相違ない	そういない	without doubt
+御身	おんみ	you (very formal, archaic)
+何者	なにもの	who; what kind of person
 仕える	つかえる	to serve
+面会	めんかい	meeting, audience
+望む	のぞむ	to desire
+既に	すでに	already; too late
+よろしい	よろしい	good; OK
+屋敷	やしき	mansion
+会見	かいけん	meeting, audience
+はべらせる	はべらせる	to keep (people) in attendance around oneself

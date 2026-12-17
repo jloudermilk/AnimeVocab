@@ -1,5 +1,5 @@
 @title 領民0人スタートの辺境領主様 Season 1 common words
-# Setting and titles
+# Setting, titles, peoples, magic and village life
 領地	りょうち	domain; territory held by a lord
 領主	りょうしゅ	lord of a domain
 領民	りょうみん	people of a domain; subjects
@@ -21,7 +21,6 @@
 免税	めんぜい	tax exemption
 街道	かいどう	highway
 内乱	ないらん	civil war
-# Peoples
 鬼人族	きじんぞく	the horned onikin tribe	Alna's people
 族長	ぞくちょう	tribal chief
 亜人	あじん	demi-human
@@ -38,7 +37,6 @@
 兵士	へいし	soldier
 領兵	りょうへい	soldier of the domain
 護衛	ごえい	escort; guard
-# Family and values
 男気	おとこぎ	manliness; a man's worth as a provider	the tribe's measure of a man
 良人	おっと	husband	literary spelling of 夫
 嫁	よめ	wife; bride
@@ -52,7 +50,6 @@
 約束	やくそく	promise
 救国の英雄	きゅうこくのえいゆう	the hero who saved the nation	Dias's title
 褒美	ほうび	reward
-# Magic and monsters
 魔法	まほう	magic
 魔力	まりょく	magical power
 魂鑑定	たましいかんてい	soul appraisal	shows blue, white or red
@@ -69,7 +66,6 @@
 牙	きば	fang
 爪	つめ	claw
 ツノ	ツノ	horn
-# Weapons and fighting
 戦斧	せんぷ	battle axe
 斧	おの	axe
 弓	ゆみ	bow
@@ -83,7 +79,6 @@
 守る	まもる	to protect
 油断	ゆだん	carelessness; lowering one's guard
 手加減	てかげん	going easy on someone
-# Village life
 村	むら	village
 ユルト	ユルト	yurt; round felt tent
 家畜	かちく	livestock
@@ -100,7 +95,6 @@
 宝石	ほうせき	gem
 宴	うたげ	feast
 移住	いじゅう	moving to settle
-# Recurring verbs and phrases
 受け入れる	うけいれる	to accept; to take in
 任せる	まかせる	to leave to someone
 頼む	たのむ	to ask; to rely on
@@ -113,3 +107,320 @@
 馬鹿	ばか	fool
 心配	しんぱい	worry
 仕方ない	しかたない	it can't be helped
+# Everyday words heard in most episodes
+言う	いう	to say
+分かる	わかる	to understand; to know
+思う	おもう	to think; to feel
+人	ひと	person
+出来る	できる	to be able to do; to be made; to be completed
+今	いま	now
+作る	つくる	to make; to build
+話	はなし	talk; story; matter
+二人	ふたり	two people; the two of them
+出る	でる	to go out; to appear; to come out
+みな	みな	everyone; all
+人間	にんげん	human
+もう	もう	already; now; soon
+聞く	きく	to hear; to listen; to ask
+女	おんな	woman
+持つ	もつ	to hold; to have
+手	て	hand
+帰る	かえる	to return; to go home
+気	き	mind; feeling; attention
+少し	すこし	a little
+なぜ	なぜ	why
+他	ほか	other; the rest
+ずっと	ずっと	the whole time; all along; by far
+待つ	まつ	to wait
+すごい	すごい	amazing; incredible
+よく	よく	well; often
+一緒	いっしょ	together
+使う	つかう	to use
+早い	はやい	early; quick
+やつ	やつ	guy; that one	rough
+強い	つよい	strong
+言葉	ことば	word; language
+教える	おしえる	to teach; to tell
+大丈夫	だいじょうぶ	all right; okay
+者	もの	person	formal; 〜という者 = someone called
+本当	ほんとう	true; really
+つもり	つもり	intention
+一人	ひとり	one person; alone
+死ぬ	しぬ	to die
+すぐ	すぐ	right away; soon
+必要	ひつよう	necessary
+父	ちち	father
+名前	なまえ	name
+相手	あいて	the other person; opponent
+男	おとこ	man
+仕事	しごと	work; job
+まだ	まだ	still; not yet
+知る	しる	to know; to find out
+力	ちから	strength; power
+考える	かんがえる	to think about; to consider
+悪い	わるい	bad; sorry
+今日	きょう	today
+金	かね	money
+前	まえ	before; in front
+まあ	まあ	well; I suppose
+全て	すべて	everything; all
+まず	まず	first of all
+会う	あう	to meet
+子	こ	child
+自分	じぶん	oneself
+子ども	こども	child
+目	め	eye
+青	あお	blue	the soul-appraisal colour of someone who brings good
+呼ぶ	よぶ	to call
+ほしい	ほしい	wanted; to want
+だめ	だめ	no good; not allowed
+取る	とる	to take
+出す	だす	to take out; to put out
+入る	はいる	to enter
+うまい	うまい	skilful; tasty
+きれい	きれい	pretty; clean
+歳	とし	age; years old
+もちろん	もちろん	of course
+願う	ねがう	to wish; to ask for
+生きる	いきる	to live
+全く	まったく	completely; honestly (exasperated)
+以上	いじょう	more than; any further
+確か	たしか	certain; if I remember right
+困る	こまる	to be troubled; to be in a fix
+時間	じかん	time
+連れる	つれる	to bring along
+入れる	いれる	to put in; to let in
+戦う	たたかう	to fight
+家	いえ	house; home
+おかげ	おかげ	thanks to
+やはり	やはり	as expected; after all
+頑張る	がんばる	to do one's best; to hang in there
+うれしい	うれしい	happy; glad
+話す	はなす	to talk; to speak
+終わる	おわる	to end; to finish
+日	ひ	day
+違う	ちがう	to be different; to be wrong
+とても	とても	very
+なるほど	なるほど	I see; that makes sense
+起きる	おきる	to get up; to happen
+寝る	ねる	to sleep; to go to bed
+魂	たましい	soul
+気持ち	きもち	feeling
+次	つぎ	next
+体	からだ	body
+いただく	いただく	to receive (humble)
+全員	ぜんいん	everyone; all members
+存在	そんざい	existence; being
+渡す	わたす	to hand over
+つまり	つまり	in other words
+大変	たいへん	tough; serious; very
+幸せ	しあわせ	happiness; happy
+もっと	もっと	more
+さすが	さすが	just as you'd expect from
+無理	むり	impossible; unreasonable
+深い	ふかい	deep
+向かう	むかう	to head for; to face
+しばらく	しばらく	for a while
+もし	もし	if
+与える	あたえる	to give; to grant
+種	たね	seed
+兵	へい	soldier; troops
+暮らす	くらす	to live; to make a living
+嫌	いや	unpleasant; to not want
+殺す	ころす	to kill
+申し訳ない	もうしわけない	I'm sorry; inexcusable
+思い	おもい	feelings; thoughts
+母	はは	mother
+様子	ようす	state; how things look
+戻る	もどる	to go back; to return
+用意	ようい	preparation; getting ready
+答える	こたえる	to answer
+協力	きょうりょく	cooperation
+離れる	はなれる	to leave; to be apart
+長い	ながい	long
+初めて	はじめて	for the first time
+増やす	ふやす	to increase (something)
+込める	こめる	to put into; to charge with	魔力を込める = to charge with magic
+意味	いみ	meaning
+好き	すき	liked; fond of
+大切	たいせつ	important; precious
+一体	いったい	what on earth
+兄	あに	older brother
+ただ	ただ	just; only; however
+側	がわ	side
+近づく	ちかづく	to approach
+やめる	やめる	to stop; to quit
+返す	かえす	to give back
+残る	のこる	to remain; to stay behind
+得る	える	to obtain
+白	しろ	white	the soul-appraisal colour for harmless
+方法	ほうほう	method; way
+参る	まいる	to go; to come (humble)
+安心	あんしん	relief; peace of mind
+疲れる	つかれる	to get tired
+叱る	しかる	to scold
+従う	したがう	to obey; to follow
+しっかり	しっかり	firmly; properly
+随分	ずいぶん	quite; considerably
+恐らく	おそらく	probably
+心	こころ	heart; mind
+失う	うしなう	to lose
+仲間	なかま	companion; comrade
+覚える	おぼえる	to remember; to learn
+きっと	きっと	surely
+大きい	おおきい	big
+落ち着く	おちつく	to calm down
+最初	さいしょ	the beginning; first
+必ず	かならず	without fail
+王	おう	king
+逃げる	にげる	to run away; to escape
+石	いし	stone
+親	おや	parent
+住む	すむ	to live (in a place)
+優しい	やさしい	kind; gentle
+気づく	きづく	to notice
+顔	かお	face
+見える	みえる	to be visible; to look like
+泣く	なく	to cry
+喜ぶ	よろこぶ	to be glad
+東	ひがし	east
+元気	げんき	well; lively
+期待	きたい	expectation; hope
+食べる	たべる	to eat
+結果	けっか	result
+遊ぶ	あそぶ	to play
+目的	もくてき	purpose; goal
+とりあえず	とりあえず	for now; first of all
+うそ	うそ	lie
+怒る	おこる	to get angry
+足りる	たりる	to be enough
+姿	すがた	figure; appearance
+大事	だいじ	important; precious
+実家	じっか	one's parents' home
+弱い	よわい	weak
+違い	ちがい	difference
+関係	かんけい	relationship; connection
+以外	いがい	other than; except
+若い	わかい	young
+生まれる	うまれる	to be born
+秘密	ひみつ	secret
+今後	こんご	from now on
+捨てる	すてる	to throw away; to abandon
+さっき	さっき	a little while ago
+続ける	つづける	to continue
+早速	さっそく	right away; without delay
+かなり	かなり	quite; considerably
+問題	もんだい	problem
+感じる	かんじる	to feel; to sense
+失礼	しつれい	rudeness; excuse me
+変える	かえる	to change (something)
+稼ぐ	かせぐ	to earn
+国王	こくおう	king
+水	みず	water
+近く	ちかく	nearby; near
+眠る	ねむる	to sleep
+理由	りゆう	reason
+場所	ばしょ	place
+殴る	なぐる	to punch; to hit
+耳	みみ	ear
+けが	けが	injury
+全部	ぜんぶ	all; the whole lot
+黒	くろ	black
+隠す	かくす	to hide (something)
+国	くに	country
+新た	あらた	new
+血	ち	blood
+ひどい	ひどい	awful; cruel
+助かる	たすかる	to be saved; to be a great help
+病	やまい	illness
+相談	そうだん	consultation; talking something over
+資金	しきん	funds
+見つける	みつける	to find
+危険	きけん	danger; dangerous
+価値	かち	value; worth
+大人	おとな	adult
+まさか	まさか	surely not; no way
+明日	あした	tomorrow
+売る	うる	to sell
+絶対	ぜったい	absolutely; definitely
+育てる	そだてる	to raise; to grow
+夢	ゆめ	dream
+痛い	いたい	painful
+希望	きぼう	hope; wish
+形	かたち	shape; form
+暮らし	くらし	life; living
+半分	はんぶん	half
+伝える	つたえる	to tell; to pass on
+夜	よる	night
+建てる	たてる	to build
+決める	きめる	to decide
+臭い	におい	smell
+事情	じじょう	circumstances
+働く	はたらく	to work
+おいしい	おいしい	delicious
+勝つ	かつ	to win
+体調	たいちょう	physical condition
+似る	にる	to resemble
+武器	ぶき	weapon
+始める	はじめる	to begin (something)
+しゃべる	しゃべる	to talk; to speak
+勝手	かって	doing as one pleases; without permission
+示す	しめす	to show; to indicate
+真面目	まじめ	serious; earnest
+とにかく	とにかく	anyway; in any case
+始まる	はじまる	to begin
+戦い	たたかい	battle; fight
+最後	さいご	last; the end
+増える	ふえる	to increase
+腹	はら	belly; stomach
+高い	たかい	high; expensive
+認める	みとめる	to acknowledge; to approve
+怖い	こわい	scary
+当然	とうぜん	natural; of course
+無事	ぶじ	safe; unharmed
+久しぶり	ひさしぶり	after a long time
+面倒	めんどう	trouble; bother	面倒を見る = to look after
+上がる	あがる	to go up; to rise
+貴重	きちょう	precious; valuable
+噂	うわさ	rumour
+争い	あらそい	conflict; dispute
+変わる	かわる	to change
+支える	ささえる	to support
+難しい	むずかしい	difficult
+承知	しょうち	understanding; consent	承知しました = understood
+断る	ことわる	to refuse
+似合う	にあう	to suit
+大好き	だいすき	to love; very fond of
+仲	なか	relationship; terms
+すばらしい	すばらしい	wonderful
+多い	おおい	many; a lot
+弟	おとうと	younger brother
+本気	ほんき	serious; in earnest
+いろいろ	いろいろ	various
+貸す	かす	to lend
+責任	せきにん	responsibility
+届く	とどく	to reach; to arrive
+安定	あんてい	stability
+可能	かのう	possible
+見事	みごと	splendid; admirable
+全然	ぜんぜん	not at all
+少ない	すくない	few; little
+忘れる	わすれる	to forget
+結ぶ	むすぶ	to tie; to form (a bond)
+例えば	たとえば	for example
+生活	せいかつ	daily life; living
+理解	りかい	understanding
+連中	れんちゅう	that lot; those guys
+合わせる	あわせる	to match; to combine
+いずれ	いずれ	sooner or later
+信じる	しんじる	to believe
+やっと	やっと	at last
+効く	きく	to be effective; to work
+都合	つごう	convenience; circumstances
+抱える	かかえる	to hold in one's arms; to have (a problem)
+救う	すくう	to save; to rescue
+準備	じゅんび	preparation
+引く	ひく	to pull
+聞こえる	きこえる	to be audible
+抱く	だく	to hold in one's arms; to hug
+報告	ほうこく	report

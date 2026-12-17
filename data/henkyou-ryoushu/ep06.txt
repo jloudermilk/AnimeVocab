@@ -1,51 +1,208 @@
 @episode 6
+# Words that come up more than once in this episode
 閉じ込める	とじこめる	to shut in
-命の恩人	いのちのおんじん	person who saved one's life
-大耳跳び鼠人族	おおみみとびそびとぞく	long-eared jerboa people
-お仕置き	おしおき	punishment (of a child)
-巻き込む	まきこむ	to drag into
+ネズミ	ネズミ	mouse; rat
 森人族	もりびとぞく	forest-folk race
-死の間際	しのまぎわ	the moment before death
-墓石	はかいし	gravestone
-血脈	けつみゃく	bloodline
-家系図	かけいず	family tree
+知識	ちしき	knowledge; information
 結界	けっかい	protective barrier
-備わる	そなわる	to be endowed with
+偉い	えらい	great; excellent
 悪用	あくよう	misuse
-寝静まる	ねしずまる	to fall fast asleep (of a household)
-夜目が利く	よめがきく	to see well in the dark
-献上	けんじょう	presenting to a superior
-安泰	あんたい	secure; at peace
-一目惚れ	ひとめぼれ	love at first sight
-釘付け	くぎづけ	glued to the spot
-やらかす	やらかす	to mess up; to pull (a stunt)
+毎日	まいにち	every day
+吸う	すう	to suck; to breathe in
+バレる	バレる	to be found out
+朝	あさ	morning
+役目	やくめ	duty; role
+離す	はなす	to let go; to separate
+東部	とうぶ	eastern part; the east
+生える	はえる	to grow; to spring up
+募集	ぼしゅう	recruitment; invitation
 黒幕	くろまく	mastermind behind the scenes
 そそのかす	そそのかす	to incite; to egg on
+猿人族	さるびとぞく	monkey people
+諦める	あきらめる	to give up; to abandon
+近い	ちかい	near; close
+寝床	ねどこ	bed
+連れ込む	つれこむ	to bring
+何事	なにごと	what on earth; what's going on
+賛同	さんどう	approval; endorsement
+来客	らいきゃく	visitor
+複数	ふくすう	plural; multiple
+やたら	やたら	excessively
+デカい	デカい	huge; big
+# Words that come up once
+木箱	きばこ	wooden box; wooden crate
+重い	おもい	heavy; weighty
+つらい	つらい	painful; bitter
+命	めい	command
+命の恩人	いのちのおんじん	person who saved one's life
+一応	いちおう	more or less; though not quite satisfactorily
+眼鏡	めがね	glasses; eyeglasses
+手作り	てづくり	handmade; homegrown
+勉強	べんきょう	study
+お仕置き	おしおき	punishment (of a child)
+巻き込む	まきこむ	to drag into
+友達	ともだち	friend; companion
+整理	せいり	sorting; arrangement
+死の間際	しのまぎわ	the moment before death
+親しい	したしい	close; familiar
+成す	なす	to form; to make	森を成す = to form a forest
+生長	せいちょう	growth (of plants)
+墓石	はかいし	gravestone
+家系図	かけいず	family tree
+学ぶ	まなぶ	to study; to learn
+自ら	みずから	oneself; personally
+血脈	けつみゃく	bloodline
+木々	きぎ	(many) trees; every tree
+分け与える	わけあたえる	to distribute; to hand out
+生育	せいいく	growth, development
+早める	はやめる	to bring forward; to advance
+遠ざける	とおざける	to keep away; to keep at a distance
+作り出す	つくりだす	to manufacture; to produce
+備わる	そなわる	to be endowed with
+賢い	かしこい	wise; clever
+木の実	このみ	fruit of a tree; nut
+夜目が利く	よめがきく	to see well in the dark
+寝静まる	ねしずまる	to fall fast asleep (of a household)
+夜中	よなか	middle of the night; dead of night
+起こす	おこす	to raise; to raise up
+夜道	よみち	street at night; making a night journey
+案内	あんない	guidance; leading
+興奮	こうふん	excitement; stimulation
+生き返る	いきかえる	to revive; to come to oneself
+破く	やぶく	to tear
+喧騒	けんそう	bustle, din
+慎重	しんちょう	cautious
+危ない	あぶない	dangerous; risky
+暗い	くらい	dark; gloomy
+手洗い	てあらい	toilet; washroom	お手洗い
+押す	おす	to push; to press
+眠い	ねむい	sleepy; drowsy
+終わり	おわり	the end
+見つかる	みつかる	to be found; to be discovered
+新しい	あたらしい	new; novel
+献上	けんじょう	presenting to a superior
+覚えがめでたい	おぼえがめでたい	to stand high in someone’s favour
+正式	せいしき	due form; official
+安泰	あんたい	secure; at peace
+人前	ひとまえ	in front of others
+乳繰る	ちちくる	to have a secret affair; to meet secretly
+愛し合う	あいしあう	to love one another; to be affectionate towards each other
+兄貴	あにき	big brother (familiar)
+乳繰り合う	ちちくりあう	to canoodle (crude)
+出身	しゅっしん	origin; where one is from
+人嫌い	ひとぎらい	misanthropy; misanthrope
+有名	ゆうめい	famous
+一目惚れ	ひとめぼれ	love at first sight
+惚れる	ほれる	to fall in love; to be in love
+問う	とう	to ask; to inquire
+悪人	あくにん	bad person; villain
+犀人族	さいびとぞく	rhino people
+食事	しょくじ	meal; dinner
+犯罪者	はんざいしゃ	criminal
+看板	かんばん	signboard; sign
+釘付け	くぎづけ	glued to the spot
+やらかす	やらかす	to mess up; to pull (a stunt)
+大耳跳び鼠人族	おおみみとびそびとぞく	long-eared jerboa people
+名乗る	なのる	to call oneself
 供述	きょうじゅつ	statement; testimony
 でまかせ	でまかせ	made-up nonsense
+吹く	ふく	to blow; to breathe (fire)
+黒い	くろい	black
+布	ぬの	cloth
+責任逃れ	せきにんのがれ	dodging responsibility
+唯一	ゆいいつ	only; sole
+失敗	しっぱい	failure; mistake
+失せる	うせる	to disappear; to vanish
+失せろ	うせろ	get lost
 代替わり	だいがわり	change of head (of a house)
+厳しい	きびしい	strict; tough
+先代	せんだい	the previous head; predecessor
+西	にし	west
+商業	しょうぎょう	commerce; trade
+富	とみ	wealth
+もたらす	もたらす	to bring; to take
 痛手	いたで	heavy blow
+次男	じなん	second son
 跡を継ぐ	あとをつぐ	to succeed (someone)
 王位	おうい	the throne
+決まり	きまり	rule	決まりだな = that settles it
+末っ子	すえっこ	youngest child
+人数	にんずう	the number of people
+率いる	ひきいる	to lead (troops)
+目がない	めがない	to have no chance
+騒ぐ	さわぐ	to make noise; to make racket
 兵糧	ひょうろう	army provisions
+荷馬	にうま	pack horse
+起こる	おこる	to occur; to happen
 対処	たいしょ	dealing with
-寝床	ねどこ	bed
+全身	ぜんしん	whole; full-length
 清める	きよめる	to cleanse
+死病	しびょう	fatal disease
+洗う	あらう	to wash; to cleanse
+経験	けいけん	experience
+襲撃	しゅうげき	attack; charge
+事件	じけん	event; affair
 残党	ざんとう	remnants (of a defeated group)
+不思議	ふしぎ	wonderful; marvelous
+種類	しゅるい	variety; kind
+土	つち	soil
+まん丸	まんまる	perfect circle
 根付く	ねづく	to take root
 奇跡	きせき	miracle
+ついに	ついに	finally; at last
 実を結ぶ	みをむすぶ	to bear fruit
+喜ばしい	よろこばしい	delightful; joyous
 潜む	ひそむ	to lurk; to hide
+お初にお目に掛かります	おはつにおめにかかります	pleased to meet you for the first time (formal)
+申す	もうす	to say; to be called (humble)
+仕える	つかえる	to serve
 我輩	わがはい	I (pompous)
+伝書	でんしょ	message carrying
 諜報	ちょうほう	intelligence work; spying
+いかに	いかに	how; how much
+鳩人族	はとびとぞく	pigeon people
+手紙	てがみ	letter; missive
+次第	しだい	depending on
 至急	しきゅう	urgent
+要件	ようけん	matter; business
+開ける	あける	to open; to unwrap
+関心	かんしん	concern; interest
+可否	かひ	yes or no, whether acceptable
 検討	けんとう	consideration
-肉球	にくきゅう	paw pads
+原種	げんしゅ	original species
 不器用	ぶきよう	clumsy
+肉球	にくきゅう	paw pads
 滞在	たいざい	stay
+憧れる	あこがれる	to long for; to yearn after
+決定	けってい	decision; determination
+了解	りょうかい	comprehension; consent
+よろしい	よろしい	good; OK
 説教	せっきょう	lecture; scolding
+空気	くうき	air; atmosphere
+楽しみ	たのしみ	enjoyment; pleasure
 かたくな	かたくな	stubborn
+相応	そうおう	fitting, suitable
+向こう	むこう	opposite side; other side
+意見	いけん	opinion; view
+遠慮	えんりょ	holding back
+最高	さいこう	most; highest
+頼り	たより	reliance; something to go on
+運営	うんえい	management
+故郷	こきょう	homeland
+成長	せいちょう	growth; development
+見守る	みまもる	to watch over; to watch attentively
+読み書き	よみかき	reading and writing
 算術	さんじゅつ	arithmetic
 教育係	きょういくがかり	tutor
+許可	きょか	permission; approval
+清潔	せいけつ	clean
 心掛ける	こころがける	to make a point of
+引き受ける	ひきうける	to take on; to undertake
+旨	むね	the gist, to the effect that
+記す	しるす	to write down; to note
 承る	うけたまわる	to receive (an order)	humble
+早く	はやく	early; soon
+遅れる	おくれる	to be late; to be delayed
+はっきり	はっきり	clearly; plainly
+小さい	ちいさい	small; little
+追う	おう	to chase; to run after
