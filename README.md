@@ -18,6 +18,21 @@ python -m http.server 8765
 then open <http://localhost:8765/>. (Opening `index.html` directly from disk
 also works in most browsers.)
 
+## GitHub Pages
+
+The repo ships a workflow (`.github/workflows/pages.yml`) that publishes the
+app on every push to `main`. One-time setup after pushing:
+
+1. On GitHub open **Settings > Pages**.
+2. Under **Build and deployment > Source** choose **GitHub Actions**.
+3. Push to `main` (or run the *Deploy to GitHub Pages* workflow from the
+   Actions tab). The site appears at
+   `https://<user>.github.io/<repo>/`.
+
+All paths in the app are relative, so it works at any sub-path. Progress is
+still stored in the browser, per device; use Settings > Download backup to
+move it.
+
 ## Word list format
 
 One word per line. Fields are separated by a TAB, `|` or `;`:
