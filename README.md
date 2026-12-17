@@ -21,13 +21,14 @@ also works in most browsers.)
 ## GitHub Pages
 
 The repo ships a workflow (`.github/workflows/pages.yml`) that publishes the
-app on every push to `main`. The workflow enables Pages on the repository
-by itself on its first run (`enablement: true`), so no manual setup is
-needed: push to `main`, or run *Deploy to GitHub Pages* from the Actions
-tab, and the site appears at `https://<user>.github.io/<repo>/`.
+app on every push to `main`. One-time setup after the first push (the
+workflow's token is not allowed to enable Pages by itself):
 
-If the first run fails with "Get Pages site failed", open **Settings >
-Pages** and set **Source** to **GitHub Actions**, then re-run it.
+1. On GitHub open **Settings > Pages**.
+2. Under **Build and deployment > Source** choose **GitHub Actions**.
+3. Re-run the failed *Deploy to GitHub Pages* run from the Actions tab, or
+   push to `main` again. The site appears at
+   `https://<user>.github.io/<repo>/`.
 
 All paths in the app are relative, so it works at any sub-path. Progress is
 still stored in the browser, per device; use Settings > Download backup to
