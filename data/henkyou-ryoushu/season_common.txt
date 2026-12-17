@@ -1,0 +1,115 @@
+@title 領民0人スタートの辺境領主様 Season 1 common words
+# Setting and titles
+領地	りょうち	domain; territory held by a lord
+領主	りょうしゅ	lord of a domain
+領民	りょうみん	people of a domain; subjects
+辺境	へんきょう	frontier; remote borderland
+草原	そうげん	grassland; plain
+王国	おうこく	kingdom
+王都	おうと	royal capital
+国王陛下	こくおうへいか	His Majesty the King
+殿下	でんか	His Highness; Her Highness
+王様	おうさま	king
+王子	おうじ	prince
+王女	おうじょ	princess
+王族	おうぞく	royalty
+貴族	きぞく	noble; aristocrat
+派閥	はばつ	political faction
+神殿	しんでん	temple
+印章	いんしょう	seal	王の印章 = the king's seal
+王笏	おうしゃく	royal sceptre
+免税	めんぜい	tax exemption
+街道	かいどう	highway
+内乱	ないらん	civil war
+# Peoples
+鬼人族	きじんぞく	the horned onikin tribe	Alna's people
+族長	ぞくちょう	tribal chief
+亜人	あじん	demi-human
+獣人	じゅうじん	beast-person
+人間族	にんげんぞく	humans (as a race)
+種族	しゅぞく	race; species
+犬人族	いぬびとぞく	dog-people
+小型種	こがたしゅ	small breed
+孤児	こじ	orphan
+奴隷	どれい	slave
+行商人	ぎょうしょうにん	travelling merchant
+盗賊	とうぞく	bandit
+傭兵	ようへい	mercenary
+兵士	へいし	soldier
+領兵	りょうへい	soldier of the domain
+護衛	ごえい	escort; guard
+# Family and values
+男気	おとこぎ	manliness; a man's worth as a provider	the tribe's measure of a man
+良人	おっと	husband	literary spelling of 夫
+嫁	よめ	wife; bride
+妻	つま	wife
+夫婦	ふうふ	married couple
+結婚	けっこん	marriage
+家族	かぞく	family
+両親	りょうしん	parents
+遺言	ゆいごん	dying wishes; will
+絆	きずな	bond
+約束	やくそく	promise
+救国の英雄	きゅうこくのえいゆう	the hero who saved the nation	Dias's title
+褒美	ほうび	reward
+# Magic and monsters
+魔法	まほう	magic
+魔力	まりょく	magical power
+魂鑑定	たましいかんてい	soul appraisal	shows blue, white or red
+隠蔽魔法	いんぺいまほう	concealment magic
+敵意	てきい	hostility
+味方	みかた	ally; someone on your side
+敵	てき	enemy
+瘴気	しょうき	miasma
+素材	そざい	materials (from a slain monster)
+モンスター	モンスター	monster
+ドラゴン	ドラゴン	dragon
+ドラゴン殺し	ドラゴンごろし	dragon slayer
+獲物	えもの	prey; quarry
+牙	きば	fang
+爪	つめ	claw
+ツノ	ツノ	horn
+# Weapons and fighting
+戦斧	せんぷ	battle axe
+斧	おの	axe
+弓	ゆみ	bow
+矢	や	arrow
+鎧	よろい	armour
+戦争	せんそう	war
+戦場	せんじょう	battlefield
+狩り	かり	hunting
+狩る	かる	to hunt
+倒す	たおす	to defeat; to bring down
+守る	まもる	to protect
+油断	ゆだん	carelessness; lowering one's guard
+手加減	てかげん	going easy on someone
+# Village life
+村	むら	village
+ユルト	ユルト	yurt; round felt tent
+家畜	かちく	livestock
+メーア	メーア	baar; the sheep-like animals
+黒ギー	くろギー	black ghee; a wild ox-like beast
+群れ	むれ	herd; flock
+馬	うま	horse
+畑	はたけ	field (for crops)
+竈場	かまどば	shared outdoor kitchen of stoves
+薬湯	やくとう	medicinal herb brew
+薬草	やくそう	medicinal herb
+食料	しょくりょう	food supplies
+金貨	きんか	gold coin
+宝石	ほうせき	gem
+宴	うたげ	feast
+移住	いじゅう	moving to settle
+# Recurring verbs and phrases
+受け入れる	うけいれる	to accept; to take in
+任せる	まかせる	to leave to someone
+頼む	たのむ	to ask; to rely on
+助ける	たすける	to help; to save
+世話	せわ	care; looking after
+様子を見る	ようすをみる	to see how things are
+放っておく	ほうっておく	to leave alone
+交渉	こうしょう	negotiation
+立派	りっぱ	splendid; fine	立派な領主 = a fine lord
+馬鹿	ばか	fool
+心配	しんぱい	worry
+仕方ない	しかたない	it can't be helped
