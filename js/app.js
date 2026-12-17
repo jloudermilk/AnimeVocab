@@ -267,7 +267,7 @@ const App = (() => {
 葬送	そうそう	funeral; sending off the dead
 ありがとう	thank you            (2 fields: reading or meaning, auto-detected)
 なるほど                           (word only, fill in later)</pre>
-<p class="hint">Words that appear in both the season list and an episode list become one shared card.</p></details>`;
+<p class="hint">Words that appear in both the season list and an episode list become one shared card. Full rules: <a href="https://github.com/jloudermilk/AnimeVocab/blob/main/FORMAT.md" target="_blank" rel="noopener">format guide</a>.</p></details>`;
   }
 
   async function handleFiles(kind, files) {

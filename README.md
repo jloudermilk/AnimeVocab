@@ -49,7 +49,9 @@ One word per line. Fields are separated by a TAB, `|` or `;`:
 なるほど                           (bare word, fill in later from Browse > Edit)
 ```
 
-See `samples/` for a season list and two episode lists.
+See `samples/` for a season list and two episode lists, and
+[FORMAT.md](FORMAT.md) for the full rules (separators, headers, how 1–4 fields
+are interpreted, file naming, duplicates).
 
 ### Season vs episode lists
 
